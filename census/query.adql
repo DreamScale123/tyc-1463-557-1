@@ -1,0 +1,8 @@
+SELECT g.source_id, g.ra, g.dec, g.l, g.b, g.ecl_lon, g.ecl_lat, g.parallax, g.parallax_error, g.pmra, g.pmdec, g.ruwe,
+ g.phot_g_mean_mag, g.phot_bp_mean_mag, g.phot_rp_mean_mag, g.bp_rp, g.phot_bp_rp_excess_factor, g.ipd_frac_multi_peak,
+ g.ipd_gof_harmonic_amplitude, g.non_single_star, g.radial_velocity, g.radial_velocity_error, g.rv_nb_transits,
+ g.visibility_periods_used, g.astrometric_matched_transits, g.phot_g_n_obs, g.duplicated_source, g.astrometric_excess_noise,
+ ap.teff_gspphot, ap.logg_gspphot, ap.mh_gspphot, ap.ebpminrp_gspphot, ap.teff_gspspec, ap.logg_gspspec, ap.mh_gspspec,
+ ap.alphafe_gspspec, ap.flags_gspspec, ap.mh_gspspec_lower, ap.mh_gspspec_upper, ap.logchisq_gspspec
+FROM gaiadr3.gaia_source AS g LEFT JOIN gaiadr3.astrophysical_parameters AS ap ON g.source_id = ap.source_id
+WHERE g.parallax > 3.3333 AND g.parallax_over_error > 50 AND g.bp_rp BETWEEN 0.65 AND 1.00 AND g.ruwe < 1.4 AND g.phot_g_mean_mag < 14

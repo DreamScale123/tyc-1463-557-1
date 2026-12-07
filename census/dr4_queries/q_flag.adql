@@ -1,0 +1,9 @@
+SELECT g.source_id, g.parallax, g.parallax_error, g.pmra, g.pmdec, g.ruwe, g.phot_g_mean_mag, g.bp_rp, g.radial_velocity, g.radial_velocity_error,
+ g.rv_nb_transits, g.rv_renormalised_gof, g.astrometric_excess_noise, g.ipd_frac_multi_peak, g.teff, g.logg, g.mh, g.ap_origin, g.astrometry_origin,
+ g.tentative_parallax_bias, g.unreliable_astrometry, g.blended, g.fraction_double_lined, g.rv_assumed_sb2, g.astrometric_params,
+ r.teff_gspspec, r.logg_gspspec, r.mh_gspspec, r.teff_gspspec_calib, r.logg_gspspec_calib, r.mh_gspspec_calib, r.alphafe_gspspec, r.flags_gspspec,
+ r.teff_gspspec_ann, r.logg_gspspec_ann, r.mh_gspspec_ann, r.flags_gspspec_ann, r.mh_gspspec_epoch_mean, r.mh_gspspec_epoch_std, r.logg_gspspec_epoch_mean, r.logg_gspspec_epoch_std,
+ r.radius_flame_spec, r.mass_flame_spec, r.logchisq_gspspec,
+ x.teff_gspphot, x.logg_gspphot, x.mh_gspphot, x.radius_gspphot, x.ebpminrp_gspphot
+FROM gaiadr4.gaia_source AS g LEFT JOIN gaiadr4.ap_rvs AS r ON g.source_id = r.source_id LEFT JOIN gaiadr4.ap_xp AS x ON g.source_id = x.source_id
+WHERE g.source_id IN (4991372058087030144,6531548395584818048,4781200307358664320,1247688175582546688,2854156302502042112,1713021459465748992,6675061905986979328,6606181664329014784,503157690766684032,577246456440688256,2860377030053811200,4680412027810359424,4943020548923488128,817780125554614912,369906845803082880)

@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS n FROM gaiadr3.gaia_source AS g WHERE g.parallax > 3.3333 AND g.parallax_over_error > 50 AND g.bp_rp BETWEEN 0.65 AND 1.00 AND g.ruwe < 1.4 AND g.phot_g_mean_mag < 14
