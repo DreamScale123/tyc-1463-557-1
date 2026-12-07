@@ -1,0 +1,156 @@
+{
+ "survey": "apogee",
+ "gravity_column": "logg_spec",
+ "gateA": [
+  {
+   "tr": 0,
+   "range": "3800-4200",
+   "ncells": 2,
+   "s": NaN,
+   "err": NaN,
+   "n_sg": 63
+  },
+  {
+   "tr": 1,
+   "range": "4200-4600",
+   "ncells": 0,
+   "s": NaN,
+   "err": NaN,
+   "n_sg": 0
+  },
+  {
+   "tr": 2,
+   "range": "4600-5000",
+   "ncells": 3,
+   "s": 0.8789286816851594,
+   "err": 0.001699482858315159,
+   "n_sg": 5531
+  },
+  {
+   "tr": 3,
+   "range": "5000-5500",
+   "ncells": 5,
+   "s": 0.8419713525705111,
+   "err": 0.00208330227247752,
+   "n_sg": 6719
+  },
+  {
+   "tr": 4,
+   "range": "5500-6000",
+   "ncells": 5,
+   "s": 0.9272308117846666,
+   "err": 0.004199977566946894,
+   "n_sg": 3482
+  },
+  {
+   "tr": 5,
+   "range": "6000-6500",
+   "ncells": 5,
+   "s": 1.1467991136136244,
+   "err": 0.008803262140397524,
+   "n_sg": 2125
+  }
+ ],
+ "powered_ranges": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "gateB_slope": -0.8260186191995728,
+ "rv_offset": 0.27248600000000067,
+ "n_star_level": 179435,
+ "n_selected_any_astrometry": 29,
+ "groups": {
+  "primary_clean_powered": {
+   "label": "primary clean powered",
+   "n": 0
+  },
+  "primary_clean_unpowered": {
+   "label": "primary clean, Teff range without power",
+   "n": 0
+  },
+  "primary_dr3clean_dr4fail": {
+   "label": "primary DR3-clean but DR4 fails",
+   "n": 1,
+   "mean_delta": 0.2187053336820046,
+   "mean_r": -0.0888204202745948,
+   "se": 0.04872072516732897,
+   "mean_P_C": -0.01591500959040309,
+   "mean_P_LM": -0.18065467773959124,
+   "n_LM": 0,
+   "n_compact": 0,
+   "n_undecided": 1,
+   "n_LM_literal": 0,
+   "n_compact_literal": 1,
+   "verdict": "undecided"
+  },
+  "primary_wrongdist": {
+   "label": "primary wrong-distance group",
+   "n": 24,
+   "mean_delta": 0.29019383008514094,
+   "mean_r": -0.17053223753737676,
+   "se": 0.00974992086058451,
+   "mean_P_C": -0.017866332046143334,
+   "mean_P_LM": -0.23970550682716354,
+   "n_LM": 11,
+   "n_compact": 6,
+   "n_undecided": 7,
+   "n_LM_literal": 12,
+   "n_compact_literal": 7,
+   "verdict": "supports missing light"
+  },
+  "looser_clean_powered": {
+   "label": "looser clean powered",
+   "n": 0
+  },
+  "looser_clean_unpowered": {
+   "label": "looser clean, Teff range without power",
+   "n": 0
+  },
+  "looser_dr3clean_dr4fail": {
+   "label": "looser DR3-clean but DR4 fails",
+   "n": 1,
+   "mean_delta": 0.2187053336820046,
+   "mean_r": -0.0888204202745948,
+   "se": 0.04872072516732897,
+   "mean_P_C": -0.01591500959040309,
+   "mean_P_LM": -0.18065467773959124,
+   "n_LM": 0,
+   "n_compact": 0,
+   "n_undecided": 1,
+   "n_LM_literal": 0,
+   "n_compact_literal": 1,
+   "verdict": "undecided"
+  },
+  "looser_wrongdist": {
+   "label": "looser wrong-distance group",
+   "n": 26,
+   "mean_delta": 0.29587618724663084,
+   "mean_r": -0.17989660774462152,
+   "se": 0.009490017571382034,
+   "mean_P_C": -0.01852989697887691,
+   "mean_P_LM": -0.24439923964349625,
+   "n_LM": 13,
+   "n_compact": 6,
+   "n_undecided": 7,
+   "n_LM_literal": 14,
+   "n_compact_literal": 7,
+   "verdict": "supports missing light"
+  }
+ },
+ "multiple_testing": {
+  "N": 0,
+  "f3": 0.0038197864940391225,
+  "expected_noise_flags": 0.0,
+  "gaussian": 0.0
+ },
+ "noise_selection": {
+  "N_pool": 72630,
+  "median_sig_delta": 0.01355884195072783,
+  "expected_pure_noise_delta_ge_020": 0.0006861429921794645,
+  "expected_pure_noise_delta_ge_015": 0.1015120233821239
+ },
+ "clean_targets": [],
+ "named": []
+}

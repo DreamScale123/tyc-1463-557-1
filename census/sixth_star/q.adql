@@ -1,0 +1,4 @@
+SELECT g.source_id, g.ra, g.dec, g.parallax, g.parallax_error, g.ruwe, g.radial_velocity, g.radial_velocity_error, g.rv_nb_transits, g.astrometry_origin, g.unreliable_astrometry, g.fraction_double_lined,
+ r.teff_gspspec_ann, r.logg_gspspec_ann, r.mh_gspspec_ann, r.mh_gspspec, r.flags_gspspec, x.teff_gspphot, x.logg_gspphot, x.mh_gspphot
+FROM gaiadr4.gaia_source AS g LEFT JOIN gaiadr4.ap_rvs AS r ON g.source_id = r.source_id LEFT JOIN gaiadr4.ap_xp AS x ON g.source_id = x.source_id
+WHERE g.source_id = 1150102120571406208

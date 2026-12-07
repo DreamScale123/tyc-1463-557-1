@@ -1,0 +1,2 @@
+source_id,ra,dec,parallax,parallax_error,ruwe,radial_velocity,radial_velocity_error,rv_nb_transits,astrometry_origin,unreliable_astrometry,fraction_double_lined,teff_gspspec_ann,logg_gspspec_ann,mh_gspspec_ann,mh_gspspec,flags_gspspec,teff_gspphot,logg_gspphot,mh_gspphot
+1150102120571406208,92.24465945811713,85.4733166817144,4.119897743818278,0.004950559,1.0079429,14.930188,0.51566017,43,all_source_astrometry,false,0.0,5649.1714,4.2173095,-0.11533033,0.2563241,00000000000000019999999999999999999999999999999999999999999,5461.5107,4.5981,-0.1836

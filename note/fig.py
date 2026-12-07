@@ -14,7 +14,7 @@ fig,ax=plt.subplots(figsize=(3.35,3.05),dpi=300)
 hb=ax.hexbin(d.bp_rp,d.MG,gridsize=(70,60),cmap=cmap,norm=LogNorm(vmin=1,vmax=400),mincnt=1,linewidths=0)
 cx=np.linspace(0.65,0.91,100)
 ax.plot(cx,ridge(cx),color=ink,lw=1.0); ax.plot(cx,ridge(cx)+1.0,color=ink,lw=0.8,ls=(0,(3,3)))
-ax.annotate("typical star",(0.668,float(ridge([0.668])[0])),xytext=(0.652,2.72),fontsize=6.3,color=mute,ha="left",arrowprops=dict(arrowstyle="-",color=mute,lw=0.5))
+ax.annotate("median star",(0.668,float(ridge([0.668])[0])),xytext=(0.652,2.72),fontsize=6.3,color=mute,ha="left",arrowprops=dict(arrowstyle="-",color=mute,lw=0.5))
 ax.annotate("1 mag fainter",(0.70,float(ridge([0.70])[0])+1.0),xytext=(0.652,5.65),fontsize=6.3,color=mute,ha="left",arrowprops=dict(arrowstyle="-",color=mute,lw=0.5))
 for n,c,m,off,ha in stars:
     ax.plot([c],[m],marker="o",ms=5.2,mfc="#c2410c",mec="white",mew=0.9,ls="none",zorder=5)

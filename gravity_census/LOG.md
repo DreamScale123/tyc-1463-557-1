@@ -1,0 +1,34 @@
+# gravcensus LOG (UTC)
+- 16:21 start. Read _lead/galah RESULTS/CRITERIA/t6.py, sibs RESULTS and scripts.
+- 16:25 VizieR V/162/dr11sl (LAMOST DR11 LRS) column scan too slow (~13 KB/s, ~70 rows/s) for millions of rows; stopped.
+- 16:28 www.lamost.org DR10 v2.0 LRS stellar catalogue (csv.gz, 1.01 GB, has gaia_source_id, gaia_g_mean_mag, snr*, LASP teff/logg/feh/rv/alpha) reachable at ~100 KB/s. Started resumable single-stream download (scripts/fetch_lamost.sh) at 16:29.
+- APOGEE DR17 on VizieR III/286 has both `logg` (calibrated LOGG) and `loggSp` (FPARAM[1], raw spectroscopic fit). No RUWE column.
+- 16:40 Gaia archive: anonymous upload (TAP_UPLOAD) works. Async jobs have a 60 s execution limit (45k-row job ABORTED at 60 s); 15k-row upload job ran in <21 s. Using 20k-id chunks, one job at a time, 10 s gaps.
+- 16:44 GALAH DR4 calibration set pulled (datacentral TAP; 3800-6800 K, logg>=3.3, flag_sp=0, S/N>=40, ruwe<1.2): for formula verification and mass/BC fits only.
+- 16:46 APOGEE DR17 pull: 290,145 rows (254,486 Gaia ids) with TeffSp 3500-6900, loggSp>3, SNR>=30, plx>0.3.
+- 16:48 www.sdss4.org (DR17 ASPCAP docs) refused by proxy (403). Used data.sdss.org datamodel: LOGG = calibrated PARAM, LOGG_SPEC = FPARAM[1] raw fit.
+- 16:49 Started APOGEE Gaia DR3 upload jobs (12 x 20k).
+- 16:49 CRITERIA.md written (pre-registration), before any residual computed.
+- 17:03 APOGEE Gaia DR3 done (12 jobs; 2 transient server errors retried). APOGEE stage 1: 116,667 quality dwarfs (any astrometry), 86,773 clean single control dwarfs; sigma_r 0.03-0.08 dex; gate A s = 0.88/0.84/0.93/1.15 for 4600-5000/5000-5500/5500-6000/6000-6500 K; 3800-4600 K not measurable (no subgiants).
+- 17:04 LAMOST DR3 + 2MASS-join upload job (20k ids) ABORTED at the 60 s limit: the 2MASS join is too slow at scale. Per the pre-registered fallback, LAMOST luminosities use Gaia G with the Andrae+2018 BC_G (no 2MASS). 2MASS Ks will be fetched only for target candidates as a cross-check.
+- 17:12 Amendment A1 (logistics) written. DR4 gaia_source lacks parallax for NSS-origin stars; NSS tables queried separately.
+- 17:19 APOGEE gate B: slope -0.83+/-0.03; pre-registered mean criterion FAILS (companion light); Amendment A2 (post hoc for APOGEE) passes.
+- 17:31 Gaia-archive cone join (uploaded positions + CONTAINS) aborts at 60 s even for 29 targets; neighbour check done instead with single VizieR I/355 cone searches (5", _r in arcsec).
+- 17:35 APOGEE: 29 candidates (delta>=0.20, D_colour>=0.40, |dT|<=150, [Fe/H]>=-0.4, any astrometry). DR4 NSS (7 tables) + ap_rvs queued for them.
+- 17:40 APOGEE stage 3 final: 0 clean targets (primary/looser); 1 DR3-clean star fails DR4 (plx ratio 0.976) -> undecided; 24-star wrong-distance group supports missing light (= positive control).
+- 17:45 APOGEE stage 4: 50% missing light recovered 94.8%; compact injections flagged LM-like 0.1-0.2%; limit < 5.7 per 1e5 (all powered, 4600-6500 K).
+- 17:55 RESULTS.md: APOGEE section written. LAMOST download ~68%; LAMOST DR3 chunks A000-A012 done.
+- 17:58 LAMOST part A DR3 (20 chunks) done. stage3 aggregation vectorized (identical APOGEE output, fp rounding only). prep_lamost: tolerate missing 2MASS columns. Pipeline test on LAMOST part A (no target inspected): 240k quality dwarfs, gate A 1.04/1.04/0.87/0.58 for 4600-6500 K, 4000-4600 not measurable; ridge scatter 0.28 mag; f3 0.008.
+- 18:00 Gaia DR4 fetch started for LAMOST part-A gate-B pool (37,774 ids; pool definition does not depend on cell medians).
+- 18:05 LAMOST part-A gate-B pool: DR4 gaia_source (35,584 rows of 37,774 ids; 15,090 nss_two_body_orbit origin) and NSS parallaxes (16,641 ids x 3 tables) fetched.
+- 18:07 LAMOST rows 1-6,133,387 filtered (partial download, tag B): 2,153,361 spectra kept, 1,268,033 new Gaia ids (64 chunks) -> Gaia DR3 queue started. S1 (817780125554614912) is in LAMOST LRS. Named stars now kept through all filters (labelled).
+- 18:08 Own copies of the coordinator's refit.py/fit_lib.py/fetch_ea.sh in scripts/ (output paths point to gravcensus; the original writes into _lead/, so it is not run).
+- 18:40 LAMOST download complete (1,013,679,748 bytes, gzip test OK; the first download task hit its 2 h background limit 18 MB short and was resumed). Full filter (tag C): 7,450,303 rows, 2,668,571 spectra kept, 267,664 more Gaia ids (14 chunks). Total LAMOST Gaia ids 1,930,578.
+- 18:44 Named stars in LAMOST DR10 v2.0 LRS AFGK catalogue: only S1 (1 spectrum, obsid 627414139, S/N_g 230). Positional search (5") of the full catalogue finds no row for T or S2; N1 (dec -44.6) and N2 (dec -24.1) are absent.
+- 18:57 Coordinator's time limit: Amendment A3 (LAMOST logistics: rows 1-6.13M only, gate-B pool from first 1.64M rows, DR4 for selected stars + 5k controls, time-capped neighbour checks) written before any LAMOST gate-B or target residual.
+- 19:01 LAMOST stage 1: 972,546 quality dwarfs, 813,370 controls; gate A 1.05/1.03/0.85/0.56 (4600-6500 K); 4000-4600 not measurable.
+- 19:07 LAMOST gate B: slope -0.80+/-0.015; ratio<0.92 mean r -0.026+/-0.002 (pass as pre-registered); A2 -0.098+/-0.005 (pass). DR4 random-control pass fraction 0.554 (37.6% fail the 2% parallax-ratio cut).
+- 19:08 S1 placed (LAMOST LRS, 1 spectrum): r -0.228+/-0.050, delta 0.397, P_C -0.058, P_LM -0.318.
+- 19:30 LAMOST stage 3/4: 1,893 selected, 697 pre-clean, 509 clean (147 pre-clean, all compact-class, neighbour check not done at the 20-min cap). Primary clean powered 502: mean r +0.073+/-0.003 (P_C -0.034, P_LM -0.189) -> supports compact. 5 LM-like (expected from noise tail 4.5): S1, 3337411930859114368, 2872318241729122816, and two spectrum/Gaia mismatches (865993435556858880, 3272573322149488896: Gaia BP-RP 2.8, spectra G3/G7).
+- 19:40 Follow-up of the two non-S1 survivors: DR4 epoch refit (own copy of refit.py): plx 4.520+/-0.010 and 1.468+/-0.016, stable, no wobble; AllWISE no mid-IR excess; GALEX AIS none within 5"; GSP-Spec [M/H] -0.06 for 3337411930859114368. VizieR I/355/paramp query returned nothing (column constraint likely wrong; not pursued).
+- 19:52 RESULTS.md final write-up (LAMOST + APOGEE, S1 placement, population, limits, not-done list).
