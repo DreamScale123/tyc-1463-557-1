@@ -1,0 +1,231 @@
+{
+ "[C/Fe]": {
+  "sigma": 0.0383,
+  "groups": [
+   {
+    "group": "normal (|dMG|<0.5)",
+    "n": 2061,
+    "median_res": 0.001,
+    "frac_above_2sigma": 0.043,
+    "frac_below_2sigma": 0.045
+   },
+   {
+    "group": "0.5-0.7 below",
+    "n": 587,
+    "median_res": -0.023,
+    "frac_above_2sigma": 0.005,
+    "frac_below_2sigma": 0.089
+   },
+   {
+    "group": "0.7-0.9 below",
+    "n": 390,
+    "median_res": -0.044,
+    "frac_above_2sigma": 0.008,
+    "frac_below_2sigma": 0.174
+   },
+   {
+    "group": "0.9-1.3 below",
+    "n": 110,
+    "median_res": -0.07,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.382
+   },
+   {
+    "group": ">1.3 below",
+    "n": 3,
+    "median_res": 0.042,
+    "frac_above_2sigma": 0.333,
+    "frac_below_2sigma": 0.0
+   }
+  ],
+  "targets": {
+   "T": {
+    "dMG": 1.59,
+    "res": -0.009,
+    "z": -0.2
+   },
+   "S1": {
+    "dMG": 1.53,
+    "res": 0.242,
+    "z": 6.3
+   },
+   "S2": {
+    "dMG": 1.6,
+    "res": 0.159,
+    "z": 4.2
+   }
+  }
+ },
+ "[N/Fe]": {
+  "sigma": 0.1082,
+  "groups": [
+   {
+    "group": "normal (|dMG|<0.5)",
+    "n": 2061,
+    "median_res": -0.004,
+    "frac_above_2sigma": 0.033,
+    "frac_below_2sigma": 0.01
+   },
+   {
+    "group": "0.5-0.7 below",
+    "n": 587,
+    "median_res": -0.059,
+    "frac_above_2sigma": 0.009,
+    "frac_below_2sigma": 0.01
+   },
+   {
+    "group": "0.7-0.9 below",
+    "n": 390,
+    "median_res": -0.067,
+    "frac_above_2sigma": 0.01,
+    "frac_below_2sigma": 0.026
+   },
+   {
+    "group": "0.9-1.3 below",
+    "n": 110,
+    "median_res": -0.051,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.0
+   },
+   {
+    "group": ">1.3 below",
+    "n": 3,
+    "median_res": 0.034,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.0
+   }
+  ],
+  "targets": {
+   "T": {
+    "dMG": 1.59,
+    "res": 0.139,
+    "z": 1.3
+   },
+   "S1": {
+    "dMG": 1.53,
+    "res": 0.354,
+    "z": 3.3
+   },
+   "S2": {
+    "dMG": 1.6,
+    "res": 0.472,
+    "z": 4.4
+   }
+  }
+ },
+ "[Ca/Fe]": {
+  "sigma": 0.0387,
+  "groups": [
+   {
+    "group": "normal (|dMG|<0.5)",
+    "n": 2061,
+    "median_res": -0.002,
+    "frac_above_2sigma": 0.037,
+    "frac_below_2sigma": 0.029
+   },
+   {
+    "group": "0.5-0.7 below",
+    "n": 587,
+    "median_res": -0.02,
+    "frac_above_2sigma": 0.015,
+    "frac_below_2sigma": 0.055
+   },
+   {
+    "group": "0.7-0.9 below",
+    "n": 390,
+    "median_res": -0.037,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.123
+   },
+   {
+    "group": "0.9-1.3 below",
+    "n": 110,
+    "median_res": -0.068,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.345
+   },
+   {
+    "group": ">1.3 below",
+    "n": 3,
+    "median_res": -0.011,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.333
+   }
+  ],
+  "targets": {
+   "T": {
+    "dMG": 1.59,
+    "res": -0.119,
+    "z": -3.1
+   },
+   "S1": {
+    "dMG": 1.53,
+    "res": -0.098,
+    "z": -2.5
+   },
+   "S2": {
+    "dMG": 1.6,
+    "res": -0.15,
+    "z": -3.9
+   }
+  }
+ },
+ "[Mg/Fe]": {
+  "sigma": 0.0446,
+  "groups": [
+   {
+    "group": "normal (|dMG|<0.5)",
+    "n": 2061,
+    "median_res": -0.003,
+    "frac_above_2sigma": 0.088,
+    "frac_below_2sigma": 0.044
+   },
+   {
+    "group": "0.5-0.7 below",
+    "n": 587,
+    "median_res": -0.031,
+    "frac_above_2sigma": 0.034,
+    "frac_below_2sigma": 0.061
+   },
+   {
+    "group": "0.7-0.9 below",
+    "n": 390,
+    "median_res": -0.055,
+    "frac_above_2sigma": 0.005,
+    "frac_below_2sigma": 0.146
+   },
+   {
+    "group": "0.9-1.3 below",
+    "n": 110,
+    "median_res": -0.079,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.364
+   },
+   {
+    "group": ">1.3 below",
+    "n": 3,
+    "median_res": -0.104,
+    "frac_above_2sigma": 0.0,
+    "frac_below_2sigma": 0.667
+   }
+  ],
+  "targets": {
+   "T": {
+    "dMG": 1.59,
+    "res": -0.046,
+    "z": -1.0
+   },
+   "S1": {
+    "dMG": 1.53,
+    "res": 0.082,
+    "z": 1.8
+   },
+   "S2": {
+    "dMG": 1.6,
+    "res": 0.008,
+    "z": 0.2
+   }
+  }
+ },
+ "n_nontarget_dMG_gt_0.9": 123
+}

@@ -1,0 +1,157 @@
+{
+ "T": {
+  "note": "no FUV detection; field FUV exposure 110 s",
+  "dist_pc": 99.0,
+  "M0.4": {
+   "Tmax_NUV": 12300.034620130064,
+   "NUV_mag_limit": 16.705328861051033,
+   "Tmax_FUV": 9917.820378749497,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 9917.820378749497,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  },
+  "M0.6": {
+   "Tmax_NUV": 13458.671465275362,
+   "NUV_mag_limit": 16.705328861051033,
+   "Tmax_FUV": 10415.113029407037,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 10415.113029407037,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": 559086552.139561
+  },
+  "M1.0": {
+   "Tmax_NUV": 16691.381638504346,
+   "NUV_mag_limit": 16.705328861051033,
+   "Tmax_FUV": 11666.988370797095,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 11666.988370797095,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  }
+ },
+ "S1": {
+  "note": "no FUV detection; FUV exposure 125 s",
+  "dist_pc": 147.3,
+  "M0.4": {
+   "Tmax_NUV": 13327.621243625523,
+   "NUV_mag_limit": 17.140328861051035,
+   "Tmax_FUV": 10873.315921209438,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 10873.315921209438,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  },
+  "M0.6": {
+   "Tmax_NUV": 14668.923036472102,
+   "NUV_mag_limit": 17.140328861051035,
+   "Tmax_FUV": 11485.753336859758,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 11485.753336859758,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": 435942829.97821677
+  },
+  "M1.0": {
+   "Tmax_NUV": 18551.85857095543,
+   "NUV_mag_limit": 17.140328861051035,
+   "Tmax_FUV": 12992.831690476178,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 12992.831690476178,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  }
+ },
+ "S2": {
+  "note": "outside GALEX AIS coverage (nearest GUVcat sources 15 arcmin away at the field edge; no AIS field centre within 36 arcmin)",
+  "dist_pc": 206.8,
+  "M0.4": {
+   "Tmax_NUV": null,
+   "NUV_mag_limit": null,
+   "Tmax_FUV": null,
+   "FUV_mag_limit": null,
+   "Tmax_combined": null,
+   "deciding_band": null,
+   "min_cooling_age_yr_approx": null
+  },
+  "M0.6": {
+   "Tmax_NUV": null,
+   "NUV_mag_limit": null,
+   "Tmax_FUV": null,
+   "FUV_mag_limit": null,
+   "Tmax_combined": null,
+   "deciding_band": null,
+   "min_cooling_age_yr_approx": null
+  },
+  "M1.0": {
+   "Tmax_NUV": null,
+   "NUV_mag_limit": null,
+   "Tmax_FUV": null,
+   "FUV_mag_limit": null,
+   "Tmax_combined": null,
+   "deciding_band": null,
+   "min_cooling_age_yr_approx": null
+  }
+ },
+ "S3": {
+  "note": "no FUV detection; FUV exposure 315 s",
+  "dist_pc": 202.5,
+  "M0.4": {
+   "Tmax_NUV": 11109.92215790795,
+   "NUV_mag_limit": 18.849328861051035,
+   "Tmax_FUV": 11758.675482305922,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 11109.92215790795,
+   "deciding_band": "NUV",
+   "min_cooling_age_yr_approx": null
+  },
+  "M0.6": {
+   "Tmax_NUV": 12061.664222876998,
+   "NUV_mag_limit": 18.849328861051035,
+   "Tmax_FUV": 12494.118292870631,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 12061.664222876998,
+   "deciding_band": "NUV",
+   "min_cooling_age_yr_approx": 384904856.9063194
+  },
+  "M1.0": {
+   "Tmax_NUV": 14640.24417209077,
+   "NUV_mag_limit": 18.849328861051035,
+   "Tmax_FUV": 14300.440011722918,
+   "FUV_mag_limit": 19.9,
+   "Tmax_combined": 14300.440011722918,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  }
+ },
+ "S4": {
+  "note": "FUV 21.78 +- 0.30 (NUV artefact flag 17); bound = 2 sigma brighter",
+  "dist_pc": 298.2,
+  "M0.4": {
+   "Tmax_NUV": 12791.00100225334,
+   "NUV_mag_limit": 18.886328861051034,
+   "Tmax_FUV": 11175.340022780589,
+   "FUV_mag_limit": 21.18,
+   "Tmax_combined": 11175.340022780589,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  },
+  "M0.6": {
+   "Tmax_NUV": 14050.772786480033,
+   "NUV_mag_limit": 18.886328861051034,
+   "Tmax_FUV": 11827.913361100185,
+   "FUV_mag_limit": 21.18,
+   "Tmax_combined": 11827.913361100185,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": 404589573.93787605
+  },
+  "M1.0": {
+   "Tmax_NUV": 17562.645936356737,
+   "NUV_mag_limit": 18.886328861051034,
+   "Tmax_FUV": 13432.35873510793,
+   "FUV_mag_limit": 21.18,
+   "Tmax_combined": 13432.35873510793,
+   "deciding_band": "FUV",
+   "min_cooling_age_yr_approx": null
+  }
+ }
+}

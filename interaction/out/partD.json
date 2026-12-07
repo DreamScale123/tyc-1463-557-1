@@ -1,0 +1,151 @@
+{
+ "dlogL_dY_range": [
+  -1.9899590421017754,
+  -1.558149094019841
+ ],
+ "dM_dY_range": [
+  -1.891786223813534,
+  -1.5953967110612737
+ ],
+ "source": "Dartmouth isochrones, Zenodo 13810675 (Clontz et al. omega Cen set, CNO-enhanced, [alpha/Fe] +0.2/+0.4, [Fe/H] -0.25/-0.5, Y normal vs 0.40), 5-10 Gyr",
+ "T": {
+  "L_Lsun": 0.421,
+  "Teff": 5640,
+  "R_Rsun": 0.679,
+  "logg_if_M": {
+   "M0p18": 4.03,
+   "M0p3": 4.25,
+   "M0p5": 4.47,
+   "M0p9": 4.73
+  },
+  "deficit_mag": 0.91,
+  "dY_needed": [
+   0.183,
+   0.234
+  ],
+  "Y_needed": [
+   0.44,
+   0.49
+  ],
+  "M_He_reading": [
+   0.49,
+   0.55
+  ],
+  "logg_He_reading": [
+   4.47,
+   4.52
+  ]
+ },
+ "S1": {
+  "L_Lsun": 0.525,
+  "Teff": 5807,
+  "R_Rsun": 0.716,
+  "logg_if_M": {
+   "M0p18": 3.98,
+   "M0p3": 4.21,
+   "M0p5": 4.43,
+   "M0p9": 4.68
+  },
+  "deficit_mag": 0.92,
+  "dY_needed": [
+   0.185,
+   0.236
+  ],
+  "Y_needed": [
+   0.45,
+   0.5
+  ],
+  "M_He_reading": [
+   0.49,
+   0.55
+  ],
+  "logg_He_reading": [
+   4.42,
+   4.47
+  ]
+ },
+ "S2": {
+  "L_Lsun": 0.391,
+  "Teff": 5652,
+  "R_Rsun": 0.652,
+  "logg_if_M": {
+   "M0p18": 4.06,
+   "M0p3": 4.29,
+   "M0p5": 4.51,
+   "M0p9": 4.76
+  },
+  "deficit_mag": 0.84,
+  "dY_needed": [
+   0.169,
+   0.216
+  ],
+  "Y_needed": [
+   0.43,
+   0.48
+  ],
+  "M_He_reading": [
+   0.53,
+   0.58
+  ],
+  "logg_He_reading": [
+   4.53,
+   4.57
+  ]
+ },
+ "S3": {
+  "L_Lsun": 0.457,
+  "Teff": 5626,
+  "R_Rsun": 0.712,
+  "logg_if_M": {
+   "M0p18": 3.99,
+   "M0p3": 4.21,
+   "M0p5": 4.43,
+   "M0p9": 4.69
+  },
+  "deficit_mag": 0.72,
+  "dY_needed": [
+   0.145,
+   0.185
+  ],
+  "Y_needed": [
+   0.42,
+   0.46
+  ],
+  "M_He_reading": [
+   0.58,
+   0.63
+  ],
+  "logg_He_reading": [
+   4.5,
+   4.53
+  ]
+ },
+ "S4": {
+  "L_Lsun": 0.47,
+  "Teff": 5548,
+  "R_Rsun": 0.742,
+  "logg_if_M": {
+   "M0p18": 3.95,
+   "M0p3": 4.17,
+   "M0p5": 4.4,
+   "M0p9": 4.65
+  },
+  "deficit_mag": 0.98,
+  "dY_needed": [
+   0.197,
+   0.252
+  ],
+  "Y_needed": [
+   0.46,
+   0.52
+  ],
+  "M_He_reading": [
+   0.46,
+   0.53
+  ],
+  "logg_He_reading": [
+   4.36,
+   4.42
+  ]
+ }
+}

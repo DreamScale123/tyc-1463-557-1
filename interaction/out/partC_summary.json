@@ -1,0 +1,133 @@
+{
+ "n_tests": 90,
+ "n_outliers": 21,
+ "expected_chance": 1.8,
+ "outliers": [
+  {
+   "star": "T",
+   "quantity": "sfe_gspspec_calib",
+   "value": -0.40163803,
+   "percentile": 0.6349206349206349
+  },
+  {
+   "star": "S1",
+   "quantity": "rv_chisq_pvalue",
+   "value": 0.9994451,
+   "percentile": 99.71455756422456
+  },
+  {
+   "star": "S1",
+   "quantity": "cafe_gspspec_calib",
+   "value": -0.18336287,
+   "percentile": 0.8968609865470852
+  },
+  {
+   "star": "S1",
+   "quantity": "fem_gspspec_calib",
+   "value": -0.8433295,
+   "percentile": 0.1121076233183856
+  },
+  {
+   "star": "S1",
+   "quantity": "cafe_gspspec_dr3",
+   "value": -0.19,
+   "percentile": 0.0
+  },
+  {
+   "star": "S1",
+   "quantity": "alphafe_gspspec_dr3",
+   "value": -0.17,
+   "percentile": 0.0
+  },
+  {
+   "star": "S2",
+   "quantity": "fem_gspspec_calib",
+   "value": -1.3995998,
+   "percentile": 0.0
+  },
+  {
+   "star": "S2",
+   "quantity": "alphafe_gspspec_dr3",
+   "value": -0.38,
+   "percentile": 0.0
+  },
+  {
+   "star": "S3",
+   "quantity": "activityindex",
+   "value": 0.022926005,
+   "percentile": 99.16020671834626
+  },
+  {
+   "star": "S4",
+   "quantity": "activityindex",
+   "value": 0.0339562,
+   "percentile": 99.5498199279712
+  },
+  {
+   "star": "T",
+   "quantity": "LAMOST MRS loggcnn",
+   "value": 4.603,
+   "percentile": 100.0
+  },
+  {
+   "star": "T",
+   "quantity": "LAMOST MRS logglasp",
+   "value": 4.657,
+   "percentile": 99.02912621359224
+  },
+  {
+   "star": "S1",
+   "quantity": "LAMOST MRS loggcnn",
+   "value": 4.437,
+   "percentile": 99.06976744186046
+  },
+  {
+   "star": "S1",
+   "quantity": "LAMOST MRS [C/Fe]",
+   "value": 0.2678,
+   "percentile": 100.0
+  },
+  {
+   "star": "S1",
+   "quantity": "LAMOST MRS [N/Fe]",
+   "value": 0.42838,
+   "percentile": 99.48717948717947
+  },
+  {
+   "star": "S1",
+   "quantity": "LAMOST MRS [Ca/Fe]",
+   "value": -0.07186,
+   "percentile": 0.0
+  },
+  {
+   "star": "S2",
+   "quantity": "LAMOST MRS loggcnn",
+   "value": 4.604,
+   "percentile": 100.0
+  },
+  {
+   "star": "S2",
+   "quantity": "LAMOST MRS logglasp",
+   "value": 4.499,
+   "percentile": 99.13793103448276
+  },
+  {
+   "star": "S2",
+   "quantity": "LAMOST MRS [C/Fe]",
+   "value": 0.21898,
+   "percentile": 100.0
+  },
+  {
+   "star": "S2",
+   "quantity": "LAMOST MRS [N/Fe]",
+   "value": 0.51291,
+   "percentile": 100.0
+  },
+  {
+   "star": "S2",
+   "quantity": "LAMOST MRS [Ca/Fe]",
+   "value": -0.06808,
+   "percentile": 0.4807692307692308
+  }
+ ]
+}

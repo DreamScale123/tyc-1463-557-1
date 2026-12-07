@@ -1,0 +1,76 @@
+{
+ "loggcnn": {
+  "n": 2551,
+  "coef": {
+   "a": 4.242570841578808,
+   "slope_dMG": 0.18988252947156736,
+   "teff_per100K": -0.015890029817412225,
+   "feh": -0.012682057379972793
+  },
+  "resid_sigma": 0.07491398360363469,
+  "resid_sigma_faint": 0.06995813010053933,
+  "targets": {
+   "T": {
+    "logg": 4.603,
+    "dMG": 1.59,
+    "predicted_by_trend": 4.557,
+    "resid": 0.046,
+    "z": 0.61,
+    "predicted_if_physical_slope_0p4": 4.891
+   },
+   "S1": {
+    "logg": 4.437,
+    "dMG": 1.53,
+    "predicted_by_trend": 4.517,
+    "resid": -0.08,
+    "z": -1.07,
+    "predicted_if_physical_slope_0p4": 4.838
+   },
+   "S2": {
+    "logg": 4.604,
+    "dMG": 1.6,
+    "predicted_by_trend": 4.557,
+    "resid": 0.047,
+    "z": 0.62,
+    "predicted_if_physical_slope_0p4": 4.893
+   }
+  }
+ },
+ "logglasp": {
+  "n": 2539,
+  "coef": {
+   "a": 4.132452044048636,
+   "slope_dMG": 0.2687982483189045,
+   "teff_per100K": 0.012685009986804807,
+   "feh": -0.04455074624948839
+  },
+  "resid_sigma": 0.1079730936735304,
+  "resid_sigma_faint": 0.10861362645819407,
+  "targets": {
+   "T": {
+    "logg": 4.657,
+    "dMG": 1.59,
+    "predicted_by_trend": 4.58,
+    "resid": 0.077,
+    "z": 0.71,
+    "predicted_if_physical_slope_0p4": 4.788
+   },
+   "S1": {
+    "logg": 4.391,
+    "dMG": 1.53,
+    "predicted_by_trend": 4.555,
+    "resid": -0.164,
+    "z": -1.52,
+    "predicted_if_physical_slope_0p4": 4.756
+   },
+   "S2": {
+    "logg": 4.499,
+    "dMG": 1.6,
+    "predicted_by_trend": 4.571,
+    "resid": -0.072,
+    "z": -0.66,
+    "predicted_if_physical_slope_0p4": 4.781
+   }
+  }
+ }
+}

@@ -1,0 +1,1357 @@
+{
+ "agent": "masstransfer",
+ "date": "2026-12-07",
+ "criteria": "CRITERIA.md (unchanged; additions marked in RESULTS.md)",
+ "bottom_line": "No known post-interaction class is consistent with all data for any of the five stars. Companion-requiring classes excluded (0.6 Msun dark companion excluded 1 d to 131-443 yr for >=90% of orientations; <1 d any >=0.05-0.36 Msun). Companion-free classes disfavoured (He-rich needs Y~0.43-0.52; mergers/SN Ia survivors wrong CMD position/kinematics). S1 and S2 show LAMOST CNN [C/Fe] ~+0.2 and [N/Fe] ~+0.4-0.5 above controls (99.5-100th pct; S1 confirmed by SDSS-V AstroNN), T normal: grade B (data-driven pipelines at unusual gravity). Data favour single stars of unexplained small size, or an undiagnosed measurement fault.",
+ "assumptions": {
+  "orbits": "circular",
+  "companion": "dark",
+  "orientation": "isotropic, 300 draws per cell",
+  "M1_baseline": 0.9,
+  "M1_variant": 0.45,
+  "confidence": "union of tests at p<0.025 each: >=90% overall"
+ },
+ "stars": {
+  "T": {
+   "source_id": 1247688175582546688,
+   "astrometry": {
+    "n_transits": 54,
+    "eps_mas": 0.019732514452789042,
+    "parallax_mas": 10.101957535534465,
+    "dchi2_acc_obs": 2.091580703854561,
+    "dchi2_periodic_max": 10.31840455532074,
+    "P_at_max_d": 87.597522736391
+   },
+   "wd_0p6_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "443 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge50pct_M1_0p9": [
+    [
+     "1 d",
+     "666 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge90pct_M1_0p45": [
+    [
+     "1 d",
+     "443 yr"
+    ]
+   ],
+   "wd_0p6_min_frac_excluded_P_le_100yr": 1.0,
+   "bd_0p08_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "107 yr"
+    ]
+   ],
+   "ns_1p4_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "666 yr"
+    ]
+   ],
+   "below_1d_min_mass_excluded_90pct": {
+    "M1_0p2": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "M1_0p9": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "periods_d": [
+     0.05,
+     0.063,
+     0.0793,
+     0.0998,
+     0.1257,
+     0.1583,
+     0.1993,
+     0.2509,
+     0.3159,
+     0.3978,
+     0.5009,
+     0.6307,
+     0.7942,
+     1.0
+    ]
+   },
+   "uv_hottest_hidden_wd": {
+    "note": "no FUV detection; field FUV exposure 110 s",
+    "dist_pc": 99.0,
+    "M0.4": {
+     "Tmax_NUV": 12300.034620130064,
+     "NUV_mag_limit": 16.705328861051033,
+     "Tmax_FUV": 9917.820378749497,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 9917.820378749497,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    },
+    "M0.6": {
+     "Tmax_NUV": 13458.671465275362,
+     "NUV_mag_limit": 16.705328861051033,
+     "Tmax_FUV": 10415.113029407037,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 10415.113029407037,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": 559086552.139561
+    },
+    "M1.0": {
+     "Tmax_NUV": 16691.381638504346,
+     "NUV_mag_limit": 16.705328861051033,
+     "Tmax_FUV": 11666.988370797095,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 11666.988370797095,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    }
+   },
+   "ir_hidden_ms": {
+    "G_minus_Ks": 1.442,
+    "predicted": 1.419,
+    "residual_mag": 0.023,
+    "ctrl_sigma": 0.026,
+    "n_ctrl": 2285,
+    "feh_used": -0.295,
+    "allowed_Ks_excess_mag": 0.1,
+    "max_Ks_flux_fraction": 0.096,
+    "M_Ks_star": 4.18,
+    "M_Ks_companion_min": 6.72,
+    "max_hidden_MS_mass_Msun": 0.328
+   },
+   "partD": {
+    "L_Lsun": 0.421,
+    "Teff": 5640,
+    "R_Rsun": 0.679,
+    "logg_if_M": {
+     "M0p18": 4.03,
+     "M0p3": 4.25,
+     "M0p5": 4.47,
+     "M0p9": 4.73
+    },
+    "deficit_mag": 0.91,
+    "dY_needed": [
+     0.183,
+     0.234
+    ],
+    "Y_needed": [
+     0.44,
+     0.49
+    ],
+    "M_He_reading": [
+     0.49,
+     0.55
+    ],
+    "logg_He_reading": [
+     4.47,
+     4.52
+    ]
+   },
+   "lamost_logg_trend": {
+    "loggcnn": {
+     "logg": 4.603,
+     "dMG": 1.59,
+     "predicted_by_trend": 4.557,
+     "resid": 0.046,
+     "z": 0.61,
+     "predicted_if_physical_slope_0p4": 4.891
+    },
+    "logglasp": {
+     "logg": 4.657,
+     "dMG": 1.59,
+     "predicted_by_trend": 4.58,
+     "resid": 0.077,
+     "z": 0.71,
+     "predicted_if_physical_slope_0p4": 4.788
+    }
+   }
+  },
+  "S1": {
+   "source_id": 817780125554614912,
+   "astrometry": {
+    "n_transits": 84,
+    "eps_mas": 0.029258767771680794,
+    "parallax_mas": 6.787435815913744,
+    "dchi2_acc_obs": 6.475866682827473,
+    "dchi2_periodic_max": 12.080459505319595,
+    "P_at_max_d": 3.3866514163957215
+   },
+   "wd_0p6_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "241 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge50pct_M1_0p9": [
+    [
+     "1 d",
+     "443 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge90pct_M1_0p45": [
+    [
+     "1 d",
+     "295 yr"
+    ]
+   ],
+   "wd_0p6_min_frac_excluded_P_le_100yr": 0.9966666666666667,
+   "bd_0p08_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "71.1 yr"
+    ]
+   ],
+   "ns_1p4_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "362 yr"
+    ]
+   ],
+   "below_1d_min_mass_excluded_90pct": {
+    "M1_0p2": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "M1_0p9": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "periods_d": [
+     0.05,
+     0.063,
+     0.0793,
+     0.0998,
+     0.1257,
+     0.1583,
+     0.1993,
+     0.2509,
+     0.3159,
+     0.3978,
+     0.5009,
+     0.6307,
+     0.7942,
+     1.0
+    ]
+   },
+   "uv_hottest_hidden_wd": {
+    "note": "no FUV detection; FUV exposure 125 s",
+    "dist_pc": 147.3,
+    "M0.4": {
+     "Tmax_NUV": 13327.621243625523,
+     "NUV_mag_limit": 17.140328861051035,
+     "Tmax_FUV": 10873.315921209438,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 10873.315921209438,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    },
+    "M0.6": {
+     "Tmax_NUV": 14668.923036472102,
+     "NUV_mag_limit": 17.140328861051035,
+     "Tmax_FUV": 11485.753336859758,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 11485.753336859758,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": 435942829.97821677
+    },
+    "M1.0": {
+     "Tmax_NUV": 18551.85857095543,
+     "NUV_mag_limit": 17.140328861051035,
+     "Tmax_FUV": 12992.831690476178,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 12992.831690476178,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    }
+   },
+   "ir_hidden_ms": {
+    "G_minus_Ks": 1.325,
+    "predicted": 1.323,
+    "residual_mag": 0.002,
+    "ctrl_sigma": 0.026,
+    "n_ctrl": 2285,
+    "feh_used": -0.128,
+    "allowed_Ks_excess_mag": 0.1,
+    "max_Ks_flux_fraction": 0.096,
+    "M_Ks_star": 4.05,
+    "M_Ks_companion_min": 6.59,
+    "max_hidden_MS_mass_Msun": 0.347
+   },
+   "partD": {
+    "L_Lsun": 0.525,
+    "Teff": 5807,
+    "R_Rsun": 0.716,
+    "logg_if_M": {
+     "M0p18": 3.98,
+     "M0p3": 4.21,
+     "M0p5": 4.43,
+     "M0p9": 4.68
+    },
+    "deficit_mag": 0.92,
+    "dY_needed": [
+     0.185,
+     0.236
+    ],
+    "Y_needed": [
+     0.45,
+     0.5
+    ],
+    "M_He_reading": [
+     0.49,
+     0.55
+    ],
+    "logg_He_reading": [
+     4.42,
+     4.47
+    ]
+   },
+   "lamost_logg_trend": {
+    "loggcnn": {
+     "logg": 4.437,
+     "dMG": 1.53,
+     "predicted_by_trend": 4.517,
+     "resid": -0.08,
+     "z": -1.07,
+     "predicted_if_physical_slope_0p4": 4.838
+    },
+    "logglasp": {
+     "logg": 4.391,
+     "dMG": 1.53,
+     "predicted_by_trend": 4.555,
+     "resid": -0.164,
+     "z": -1.52,
+     "predicted_if_physical_slope_0p4": 4.756
+    }
+   }
+  },
+  "S2": {
+   "source_id": 369906845803082880,
+   "astrometry": {
+    "n_transits": 95,
+    "eps_mas": 0.020415151502723113,
+    "parallax_mas": 4.835883965616104,
+    "dchi2_acc_obs": 0.5946455597877502,
+    "dchi2_periodic_max": 7.21525514125824,
+    "P_at_max_d": 9.359354824793801
+   },
+   "wd_0p6_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "362 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge50pct_M1_0p9": [
+    [
+     "1 d",
+     "666 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge90pct_M1_0p45": [
+    [
+     "1 d",
+     "443 yr"
+    ]
+   ],
+   "wd_0p6_min_frac_excluded_P_le_100yr": 1.0,
+   "bd_0p08_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "107 yr"
+    ]
+   ],
+   "ns_1p4_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "543 yr"
+    ]
+   ],
+   "below_1d_min_mass_excluded_90pct": {
+    "M1_0p2": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "M1_0p9": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "periods_d": [
+     0.05,
+     0.063,
+     0.0793,
+     0.0998,
+     0.1257,
+     0.1583,
+     0.1993,
+     0.2509,
+     0.3159,
+     0.3978,
+     0.5009,
+     0.6307,
+     0.7942,
+     1.0
+    ]
+   },
+   "uv_hottest_hidden_wd": {
+    "note": "outside GALEX AIS coverage (nearest GUVcat sources 15 arcmin away at the field edge; no AIS field centre within 36 arcmin)",
+    "dist_pc": 206.8,
+    "M0.4": {
+     "Tmax_NUV": null,
+     "NUV_mag_limit": null,
+     "Tmax_FUV": null,
+     "FUV_mag_limit": null,
+     "Tmax_combined": null,
+     "deciding_band": null,
+     "min_cooling_age_yr_approx": null
+    },
+    "M0.6": {
+     "Tmax_NUV": null,
+     "NUV_mag_limit": null,
+     "Tmax_FUV": null,
+     "FUV_mag_limit": null,
+     "Tmax_combined": null,
+     "deciding_band": null,
+     "min_cooling_age_yr_approx": null
+    },
+    "M1.0": {
+     "Tmax_NUV": null,
+     "NUV_mag_limit": null,
+     "Tmax_FUV": null,
+     "FUV_mag_limit": null,
+     "Tmax_combined": null,
+     "deciding_band": null,
+     "min_cooling_age_yr_approx": null
+    }
+   },
+   "ir_hidden_ms": {
+    "G_minus_Ks": 1.453,
+    "predicted": 1.465,
+    "residual_mag": -0.012,
+    "ctrl_sigma": 0.026,
+    "n_ctrl": 2285,
+    "feh_used": -0.274,
+    "allowed_Ks_excess_mag": 0.1,
+    "max_Ks_flux_fraction": 0.096,
+    "M_Ks_star": 4.25,
+    "M_Ks_companion_min": 6.79,
+    "max_hidden_MS_mass_Msun": 0.318
+   },
+   "partD": {
+    "L_Lsun": 0.391,
+    "Teff": 5652,
+    "R_Rsun": 0.652,
+    "logg_if_M": {
+     "M0p18": 4.06,
+     "M0p3": 4.29,
+     "M0p5": 4.51,
+     "M0p9": 4.76
+    },
+    "deficit_mag": 0.84,
+    "dY_needed": [
+     0.169,
+     0.216
+    ],
+    "Y_needed": [
+     0.43,
+     0.48
+    ],
+    "M_He_reading": [
+     0.53,
+     0.58
+    ],
+    "logg_He_reading": [
+     4.53,
+     4.57
+    ]
+   },
+   "lamost_logg_trend": {
+    "loggcnn": {
+     "logg": 4.604,
+     "dMG": 1.6,
+     "predicted_by_trend": 4.557,
+     "resid": 0.047,
+     "z": 0.62,
+     "predicted_if_physical_slope_0p4": 4.893
+    },
+    "logglasp": {
+     "logg": 4.499,
+     "dMG": 1.6,
+     "predicted_by_trend": 4.571,
+     "resid": -0.072,
+     "z": -0.66,
+     "predicted_if_physical_slope_0p4": 4.781
+    }
+   }
+  },
+  "S3": {
+   "source_id": 4991372058087030144,
+   "astrometry": {
+    "n_transits": 91,
+    "eps_mas": 0.010717181194872517,
+    "parallax_mas": 4.938773638998435,
+    "dchi2_acc_obs": 1.0195230282843113,
+    "dchi2_periodic_max": 10.522766262292862,
+    "P_at_max_d": 71.4820076330875
+   },
+   "wd_0p6_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "362 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge50pct_M1_0p9": [
+    [
+     "1 d",
+     "666 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge90pct_M1_0p45": [
+    [
+     "1 d",
+     "443 yr"
+    ]
+   ],
+   "wd_0p6_min_frac_excluded_P_le_100yr": 1.0,
+   "bd_0p08_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "107 yr"
+    ]
+   ],
+   "ns_1p4_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "666 yr"
+    ]
+   ],
+   "below_1d_min_mass_excluded_90pct": {
+    "M1_0p2": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "M1_0p9": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "periods_d": [
+     0.05,
+     0.063,
+     0.0793,
+     0.0998,
+     0.1257,
+     0.1583,
+     0.1993,
+     0.2509,
+     0.3159,
+     0.3978,
+     0.5009,
+     0.6307,
+     0.7942,
+     1.0
+    ]
+   },
+   "uv_hottest_hidden_wd": {
+    "note": "no FUV detection; FUV exposure 315 s",
+    "dist_pc": 202.5,
+    "M0.4": {
+     "Tmax_NUV": 11109.92215790795,
+     "NUV_mag_limit": 18.849328861051035,
+     "Tmax_FUV": 11758.675482305922,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 11109.92215790795,
+     "deciding_band": "NUV",
+     "min_cooling_age_yr_approx": null
+    },
+    "M0.6": {
+     "Tmax_NUV": 12061.664222876998,
+     "NUV_mag_limit": 18.849328861051035,
+     "Tmax_FUV": 12494.118292870631,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 12061.664222876998,
+     "deciding_band": "NUV",
+     "min_cooling_age_yr_approx": 384904856.9063194
+    },
+    "M1.0": {
+     "Tmax_NUV": 14640.24417209077,
+     "NUV_mag_limit": 18.849328861051035,
+     "Tmax_FUV": 14300.440011722918,
+     "FUV_mag_limit": 19.9,
+     "Tmax_combined": 14300.440011722918,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    }
+   },
+   "ir_hidden_ms": {
+    "G_minus_Ks": 1.382,
+    "predicted": 1.403,
+    "residual_mag": -0.021,
+    "ctrl_sigma": 0.026,
+    "n_ctrl": 2285,
+    "feh_used": 0.155,
+    "allowed_Ks_excess_mag": 0.1,
+    "max_Ks_flux_fraction": 0.096,
+    "M_Ks_star": 4.15,
+    "M_Ks_companion_min": 6.68,
+    "max_hidden_MS_mass_Msun": 0.333
+   },
+   "partD": {
+    "L_Lsun": 0.457,
+    "Teff": 5626,
+    "R_Rsun": 0.712,
+    "logg_if_M": {
+     "M0p18": 3.99,
+     "M0p3": 4.21,
+     "M0p5": 4.43,
+     "M0p9": 4.69
+    },
+    "deficit_mag": 0.72,
+    "dY_needed": [
+     0.145,
+     0.185
+    ],
+    "Y_needed": [
+     0.42,
+     0.46
+    ],
+    "M_He_reading": [
+     0.58,
+     0.63
+    ],
+    "logg_He_reading": [
+     4.5,
+     4.53
+    ]
+   },
+   "lamost_logg_trend": null
+  },
+  "S4": {
+   "source_id": 5040370900425205760,
+   "astrometry": {
+    "n_transits": 76,
+    "eps_mas": 0.023770268301320674,
+    "parallax_mas": 3.354007818411505,
+    "dchi2_acc_obs": 6.992247808724642,
+    "dchi2_periodic_max": 16.508921649307013,
+    "P_at_max_d": 71.4820076330875
+   },
+   "wd_0p6_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "131 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge50pct_M1_0p9": [
+    [
+     "1 d",
+     "241 yr"
+    ]
+   ],
+   "wd_0p6_excluded_ge90pct_M1_0p45": [
+    [
+     "1 d",
+     "160 yr"
+    ]
+   ],
+   "wd_0p6_min_frac_excluded_P_le_100yr": 0.9766666666666667,
+   "bd_0p08_excluded_ge90pct_M1_0p9": [
+    [
+     "11.5 d",
+     "11.5 d"
+    ],
+    [
+     "21.1 d",
+     "38.7 yr"
+    ]
+   ],
+   "ns_1p4_excluded_ge90pct_M1_0p9": [
+    [
+     "1 d",
+     "197 yr"
+    ]
+   ],
+   "below_1d_min_mass_excluded_90pct": {
+    "M1_0p2": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.057,
+     0.064,
+     0.064,
+     0.072,
+     0.082,
+     0.093,
+     0.093,
+     0.105,
+     0.119,
+     0.134
+    ],
+    "M1_0p9": [
+     0.105,
+     0.119,
+     0.134,
+     0.152,
+     0.152,
+     0.172,
+     0.194,
+     0.194,
+     0.22,
+     0.249,
+     0.281,
+     0.281,
+     0.318,
+     0.36
+    ],
+    "periods_d": [
+     0.05,
+     0.063,
+     0.0793,
+     0.0998,
+     0.1257,
+     0.1583,
+     0.1993,
+     0.2509,
+     0.3159,
+     0.3978,
+     0.5009,
+     0.6307,
+     0.7942,
+     1.0
+    ]
+   },
+   "uv_hottest_hidden_wd": {
+    "note": "FUV 21.78 +- 0.30 (NUV artefact flag 17); bound = 2 sigma brighter",
+    "dist_pc": 298.2,
+    "M0.4": {
+     "Tmax_NUV": 12791.00100225334,
+     "NUV_mag_limit": 18.886328861051034,
+     "Tmax_FUV": 11175.340022780589,
+     "FUV_mag_limit": 21.18,
+     "Tmax_combined": 11175.340022780589,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    },
+    "M0.6": {
+     "Tmax_NUV": 14050.772786480033,
+     "NUV_mag_limit": 18.886328861051034,
+     "Tmax_FUV": 11827.913361100185,
+     "FUV_mag_limit": 21.18,
+     "Tmax_combined": 11827.913361100185,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": 404589573.93787605
+    },
+    "M1.0": {
+     "Tmax_NUV": 17562.645936356737,
+     "NUV_mag_limit": 18.886328861051034,
+     "Tmax_FUV": 13432.35873510793,
+     "FUV_mag_limit": 21.18,
+     "Tmax_combined": 13432.35873510793,
+     "deciding_band": "FUV",
+     "min_cooling_age_yr_approx": null
+    }
+   },
+   "ir_hidden_ms": {
+    "G_minus_Ks": 1.317,
+    "predicted": 1.346,
+    "residual_mag": -0.029,
+    "ctrl_sigma": 0.026,
+    "n_ctrl": 2285,
+    "feh_used": -0.1,
+    "allowed_Ks_excess_mag": 0.1,
+    "max_Ks_flux_fraction": 0.096,
+    "M_Ks_star": 4.18,
+    "M_Ks_companion_min": 6.72,
+    "max_hidden_MS_mass_Msun": 0.328
+   },
+   "partD": {
+    "L_Lsun": 0.47,
+    "Teff": 5548,
+    "R_Rsun": 0.742,
+    "logg_if_M": {
+     "M0p18": 3.95,
+     "M0p3": 4.17,
+     "M0p5": 4.4,
+     "M0p9": 4.65
+    },
+    "deficit_mag": 0.98,
+    "dY_needed": [
+     0.197,
+     0.252
+    ],
+    "Y_needed": [
+     0.46,
+     0.52
+    ],
+    "M_He_reading": [
+     0.46,
+     0.53
+    ],
+    "logg_He_reading": [
+     4.36,
+     4.42
+    ]
+   },
+   "lamost_logg_trend": null
+  }
+ },
+ "partC": {
+  "n_tests": 90,
+  "n_outliers": 21,
+  "expected_chance": 1.8,
+  "outliers": [
+   {
+    "star": "T",
+    "quantity": "sfe_gspspec_calib",
+    "value": -0.40163803,
+    "percentile": 0.6349206349206349
+   },
+   {
+    "star": "S1",
+    "quantity": "rv_chisq_pvalue",
+    "value": 0.9994451,
+    "percentile": 99.71455756422456
+   },
+   {
+    "star": "S1",
+    "quantity": "cafe_gspspec_calib",
+    "value": -0.18336287,
+    "percentile": 0.8968609865470852
+   },
+   {
+    "star": "S1",
+    "quantity": "fem_gspspec_calib",
+    "value": -0.8433295,
+    "percentile": 0.1121076233183856
+   },
+   {
+    "star": "S1",
+    "quantity": "cafe_gspspec_dr3",
+    "value": -0.19,
+    "percentile": 0.0
+   },
+   {
+    "star": "S1",
+    "quantity": "alphafe_gspspec_dr3",
+    "value": -0.17,
+    "percentile": 0.0
+   },
+   {
+    "star": "S2",
+    "quantity": "fem_gspspec_calib",
+    "value": -1.3995998,
+    "percentile": 0.0
+   },
+   {
+    "star": "S2",
+    "quantity": "alphafe_gspspec_dr3",
+    "value": -0.38,
+    "percentile": 0.0
+   },
+   {
+    "star": "S3",
+    "quantity": "activityindex",
+    "value": 0.022926005,
+    "percentile": 99.16020671834626
+   },
+   {
+    "star": "S4",
+    "quantity": "activityindex",
+    "value": 0.0339562,
+    "percentile": 99.5498199279712
+   },
+   {
+    "star": "T",
+    "quantity": "LAMOST MRS loggcnn",
+    "value": 4.603,
+    "percentile": 100.0
+   },
+   {
+    "star": "T",
+    "quantity": "LAMOST MRS logglasp",
+    "value": 4.657,
+    "percentile": 99.02912621359224
+   },
+   {
+    "star": "S1",
+    "quantity": "LAMOST MRS loggcnn",
+    "value": 4.437,
+    "percentile": 99.06976744186046
+   },
+   {
+    "star": "S1",
+    "quantity": "LAMOST MRS [C/Fe]",
+    "value": 0.2678,
+    "percentile": 100.0
+   },
+   {
+    "star": "S1",
+    "quantity": "LAMOST MRS [N/Fe]",
+    "value": 0.42838,
+    "percentile": 99.48717948717947
+   },
+   {
+    "star": "S1",
+    "quantity": "LAMOST MRS [Ca/Fe]",
+    "value": -0.07186,
+    "percentile": 0.0
+   },
+   {
+    "star": "S2",
+    "quantity": "LAMOST MRS loggcnn",
+    "value": 4.604,
+    "percentile": 100.0
+   },
+   {
+    "star": "S2",
+    "quantity": "LAMOST MRS logglasp",
+    "value": 4.499,
+    "percentile": 99.13793103448276
+   },
+   {
+    "star": "S2",
+    "quantity": "LAMOST MRS [C/Fe]",
+    "value": 0.21898,
+    "percentile": 100.0
+   },
+   {
+    "star": "S2",
+    "quantity": "LAMOST MRS [N/Fe]",
+    "value": 0.51291,
+    "percentile": 100.0
+   },
+   {
+    "star": "S2",
+    "quantity": "LAMOST MRS [Ca/Fe]",
+    "value": -0.06808,
+    "percentile": 0.4807692307692308
+   }
+  ],
+  "outlier_groups": {
+   "MG_failure_low_quality": 6,
+   "single_line_S_T": 1,
+   "S1_RV_too_constant": 1,
+   "logg_expected_from_control_luminosity": 5,
+   "LAMOST_Ca_pipeline_trend": 2,
+   "activity_index_S3_S4_doubtful": 2,
+   "unexplained_C_N_S1_S2": 4
+  },
+  "cn_robustness": {
+   "[C/Fe]": {
+    "sigma": 0.0383,
+    "groups": [
+     {
+      "group": "normal (|dMG|<0.5)",
+      "n": 2061,
+      "median_res": 0.001,
+      "frac_above_2sigma": 0.043,
+      "frac_below_2sigma": 0.045
+     },
+     {
+      "group": "0.5-0.7 below",
+      "n": 587,
+      "median_res": -0.023,
+      "frac_above_2sigma": 0.005,
+      "frac_below_2sigma": 0.089
+     },
+     {
+      "group": "0.7-0.9 below",
+      "n": 390,
+      "median_res": -0.044,
+      "frac_above_2sigma": 0.008,
+      "frac_below_2sigma": 0.174
+     },
+     {
+      "group": "0.9-1.3 below",
+      "n": 110,
+      "median_res": -0.07,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.382
+     },
+     {
+      "group": ">1.3 below",
+      "n": 3,
+      "median_res": 0.042,
+      "frac_above_2sigma": 0.333,
+      "frac_below_2sigma": 0.0
+     }
+    ],
+    "targets": {
+     "T": {
+      "dMG": 1.59,
+      "res": -0.009,
+      "z": -0.2
+     },
+     "S1": {
+      "dMG": 1.53,
+      "res": 0.242,
+      "z": 6.3
+     },
+     "S2": {
+      "dMG": 1.6,
+      "res": 0.159,
+      "z": 4.2
+     }
+    }
+   },
+   "[N/Fe]": {
+    "sigma": 0.1082,
+    "groups": [
+     {
+      "group": "normal (|dMG|<0.5)",
+      "n": 2061,
+      "median_res": -0.004,
+      "frac_above_2sigma": 0.033,
+      "frac_below_2sigma": 0.01
+     },
+     {
+      "group": "0.5-0.7 below",
+      "n": 587,
+      "median_res": -0.059,
+      "frac_above_2sigma": 0.009,
+      "frac_below_2sigma": 0.01
+     },
+     {
+      "group": "0.7-0.9 below",
+      "n": 390,
+      "median_res": -0.067,
+      "frac_above_2sigma": 0.01,
+      "frac_below_2sigma": 0.026
+     },
+     {
+      "group": "0.9-1.3 below",
+      "n": 110,
+      "median_res": -0.051,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.0
+     },
+     {
+      "group": ">1.3 below",
+      "n": 3,
+      "median_res": 0.034,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.0
+     }
+    ],
+    "targets": {
+     "T": {
+      "dMG": 1.59,
+      "res": 0.139,
+      "z": 1.3
+     },
+     "S1": {
+      "dMG": 1.53,
+      "res": 0.354,
+      "z": 3.3
+     },
+     "S2": {
+      "dMG": 1.6,
+      "res": 0.472,
+      "z": 4.4
+     }
+    }
+   },
+   "[Ca/Fe]": {
+    "sigma": 0.0387,
+    "groups": [
+     {
+      "group": "normal (|dMG|<0.5)",
+      "n": 2061,
+      "median_res": -0.002,
+      "frac_above_2sigma": 0.037,
+      "frac_below_2sigma": 0.029
+     },
+     {
+      "group": "0.5-0.7 below",
+      "n": 587,
+      "median_res": -0.02,
+      "frac_above_2sigma": 0.015,
+      "frac_below_2sigma": 0.055
+     },
+     {
+      "group": "0.7-0.9 below",
+      "n": 390,
+      "median_res": -0.037,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.123
+     },
+     {
+      "group": "0.9-1.3 below",
+      "n": 110,
+      "median_res": -0.068,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.345
+     },
+     {
+      "group": ">1.3 below",
+      "n": 3,
+      "median_res": -0.011,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.333
+     }
+    ],
+    "targets": {
+     "T": {
+      "dMG": 1.59,
+      "res": -0.119,
+      "z": -3.1
+     },
+     "S1": {
+      "dMG": 1.53,
+      "res": -0.098,
+      "z": -2.5
+     },
+     "S2": {
+      "dMG": 1.6,
+      "res": -0.15,
+      "z": -3.9
+     }
+    }
+   },
+   "[Mg/Fe]": {
+    "sigma": 0.0446,
+    "groups": [
+     {
+      "group": "normal (|dMG|<0.5)",
+      "n": 2061,
+      "median_res": -0.003,
+      "frac_above_2sigma": 0.088,
+      "frac_below_2sigma": 0.044
+     },
+     {
+      "group": "0.5-0.7 below",
+      "n": 587,
+      "median_res": -0.031,
+      "frac_above_2sigma": 0.034,
+      "frac_below_2sigma": 0.061
+     },
+     {
+      "group": "0.7-0.9 below",
+      "n": 390,
+      "median_res": -0.055,
+      "frac_above_2sigma": 0.005,
+      "frac_below_2sigma": 0.146
+     },
+     {
+      "group": "0.9-1.3 below",
+      "n": 110,
+      "median_res": -0.079,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.364
+     },
+     {
+      "group": ">1.3 below",
+      "n": 3,
+      "median_res": -0.104,
+      "frac_above_2sigma": 0.0,
+      "frac_below_2sigma": 0.667
+     }
+    ],
+    "targets": {
+     "T": {
+      "dMG": 1.59,
+      "res": -0.046,
+      "z": -1.0
+     },
+     "S1": {
+      "dMG": 1.53,
+      "res": 0.082,
+      "z": 1.8
+     },
+     "S2": {
+      "dMG": 1.6,
+      "res": 0.008,
+      "z": 0.2
+     }
+    }
+   },
+   "n_nontarget_dMG_gt_0.9": 123
+  },
+  "signatures": {
+   "s_process": "untested",
+   "carbon_ge_0p3": "absent (S1 +0.24, S2 +0.17, T +0.01 above control median)",
+   "cn_cycled": "not met (C high, not depleted)",
+   "spin_up": "absent in vbroad (S1 37th pct)",
+   "activity": "S3,S4 >97.5th by rule, doubtful",
+   "xray": "not reachable at 1e-5; L_X/L_bol < ~1.4e-4..9e-4",
+   "helium": "untested"
+  }
+ },
+ "verdicts": [
+  {
+   "cls": "pre-ELM / proto-He WD",
+   "verdict": "excluded",
+   "deciding": "Gaia RV scatter (P<1 d companions >=0.05-0.36 Msun excluded; 0.6-1.0 Msun at >=96.5%)"
+  },
+  {
+   "cls": "stripped He-core star, stable RGB transfer",
+   "verdict": "excluded",
+   "deciding": "companion maps (M1=0.45) + Ks colour"
+  },
+  {
+   "cls": "sub-subgiant / RS CVn",
+   "verdict": "excluded",
+   "deciding": "CMD position + RV constancy (+ X-ray for T,S1,S3,S4)"
+  },
+  {
+   "cls": "blue lurker / blue straggler accretor",
+   "verdict": "excluded",
+   "deciding": "CMD position + companion maps + UV"
+  },
+  {
+   "cls": "Ba dwarf / CH subgiant / CEMP-s",
+   "verdict": "excluded (known class); wide/lost-WD sub-case disfavoured",
+   "deciding": "companion maps; s-process untested"
+  },
+  {
+   "cls": "MS+WD binary (PCEB / ~1 au)",
+   "verdict": "excluded",
+   "deciding": "companion maps"
+  },
+  {
+   "cls": "surviving SN Ia donor",
+   "verdict": "excluded",
+   "deciding": "kinematics (thin disc)"
+  },
+  {
+   "cls": "merger product",
+   "verdict": "disfavoured",
+   "deciding": "CMD position"
+  },
+  {
+   "cls": "helium-rich star",
+   "verdict": "helium untested; class disfavoured",
+   "deciding": "needs Y~0.43-0.52; no known population above Y~0.40"
+  },
+  {
+   "cls": "metal-poor halo subdwarf",
+   "verdict": "excluded",
+   "deciding": "[Fe/H] -0.3..+0.15, thin disc"
+  },
+  {
+   "cls": "measurement fault: parallax/flux",
+   "verdict": "allowed",
+   "deciding": "no datum excludes a fixed unknown bias"
+  },
+  {
+   "cls": "measurement fault: C/N pipelines",
+   "verdict": "allowed; C/N anomaly grade B",
+   "deciding": "needs classical high-resolution abundance analysis"
+  }
+ ],
+ "grades": {
+  "post_interaction_class_grade_A": null,
+  "CN_anomaly_S1_S2": "B"
+ },
+ "files": {
+  "criteria": "CRITERIA.md",
+  "results": "RESULTS.md",
+  "companion_limits": "companion_limits.csv",
+  "abundance_table": "abundance_table.csv",
+  "maps": [
+   "png/exclusion_map_T.png",
+   "png/exclusion_map_S1.png",
+   "png/exclusion_map_S2.png",
+   "png/exclusion_map_S3.png",
+   "png/exclusion_map_S4.png"
+  ]
+ }
+}

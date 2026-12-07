@@ -1,0 +1,29 @@
+clean 162502  nophot 2.67%
+ordinary |D|<0.2: 72606 nophot 1.47%
+by G (ordinary stars only):
+  G [ 5.0, 8.0): n=   428 nophot     9 ( 2.10%)  median plx/err   1105
+  G [ 8.0, 9.0): n=  1183 nophot    18 ( 1.52%)  median plx/err    775
+  G [ 9.0, 9.5): n=  1740 nophot     7 ( 0.40%)  median plx/err    651
+  G [ 9.5,10.0): n=  3334 nophot    19 ( 0.57%)  median plx/err    518
+  G [10.0,10.5): n=  5672 nophot    41 ( 0.72%)  median plx/err    399
+  G [10.5,11.0): n= 10338 nophot    81 ( 0.78%)  median plx/err    345
+  G [11.0,11.5): n= 12965 nophot   220 ( 1.70%)  median plx/err    266
+  G [11.5,12.0): n= 14565 nophot   191 ( 1.31%)  median plx/err    287
+  G [12.0,12.5): n= 14931 nophot   258 ( 1.73%)  median plx/err    294
+  G [12.5,13.0): n=  7244 nophot   217 ( 3.00%)  median plx/err    254
+  G [13.0,14.0): n=   202 nophot     7 ( 3.47%)  median plx/err    251
+by parallax/error (ordinary stars, G 10.5-13):
+  poe [     0,     200): n=  6641 nophot   227 ( 3.42%)
+  poe [   200,     400): n= 43876 nophot   688 ( 1.57%)
+  poe [   400,     600): n=  8415 nophot    49 ( 0.58%)
+  poe [   600,     900): n=  1070 nophot     3 ( 0.28%)
+  poe [   900,    1500): n=    41 nophot     0 ( 0.00%)
+
+G 10.5-13, by D_solar:
+  D [ -9.0,-0.5): n= 13731 nophot   595 (  4.3%)
+  D [ -0.5,-0.2): n= 19781 nophot   378 (  1.9%)
+  D [ -0.2, 0.2): n= 60043 nophot   967 (  1.6%)
+  D [  0.2, 0.4): n= 20555 nophot   314 (  1.5%)
+  D [  0.4, 0.6): n=  5363 nophot    95 (  1.8%)
+  D [  0.6, 0.8): n=   514 nophot    17 (  3.3%)
+  D [  0.8, 9.0): n=   291 nophot    12 (  4.1%)

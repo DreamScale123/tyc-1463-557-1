@@ -1,0 +1,12 @@
+SELECT g.source_id, g.random_index, g.phot_g_mean_mag, g.bp_rp, g.parallax, g.parallax_over_error, g.ruwe, g.ipd_frac_multi_peak, g.ipd_gof_harmonic_amplitude, g.astrometry_origin,
+r.teff_gspspec_ann, r.logg_gspspec_ann, r.mh_gspspec_ann, r.flags_gspspec_ann, r.teff_gspspec, r.logg_gspspec, r.mh_gspspec, r.flags_gspspec,
+s.rv_nb_transits, s.rv_std_dev, s.rv_mean_of_errors, s.rv_chisq_pvalue, s.rv_renormalised_gof, s.rv_amplitude_robust, s.rv_single_method_used, s.rv_expected_sig_to_noise, s.rv_median, s.rv_time_duration,
+s.vbroad, s.vbroad_error, s.vbroad_is_valid, s.vbroad_nb_transits, s.vbroad_invalid_reason,
+e.activityindex, e.activityindex_uncertainty, e.activityindex_input,
+c.cafe_gspspec_calib, c.cafe_gspspec_nlines, c.sife_gspspec_calib, c.nafe_gspspec_calib, c.tife_gspspec_calib, c.crfe_gspspec_calib, c.ndfe_gspspec_calib, c.nife_gspspec_calib, c.sfe_gspspec_calib, c.fem_gspspec_calib, c.feiim_gspspec_calib, c.cefe_gspspec_calib, c.zrfe_gspspec_calib, c.nfe_gspspec_calib, c.mgfe_gspspec_calib
+FROM gaiadr4.gaia_source AS g JOIN gaiadr4.ap_rvs AS r ON r.source_id = g.source_id
+LEFT OUTER JOIN gaiadr4.all_source_rvs AS s ON s.source_id = g.source_id
+LEFT OUTER JOIN gaiadr4.ap_emission AS e ON e.source_id = g.source_id
+LEFT OUTER JOIN gaiadr4.ap_chem AS c ON c.source_id = g.source_id
+WHERE g.source_id BETWEEN 4650600000000000000 AND 4708100000000000000 AND g.phot_g_mean_mag BETWEEN 10.0 AND 13.5 AND g.bp_rp BETWEEN 0.65 AND 0.98 AND g.parallax_over_error > 10
+AND r.teff_gspspec_ann BETWEEN 5300 AND 6100 AND r.mh_gspspec_ann BETWEEN -0.55 AND 0.40

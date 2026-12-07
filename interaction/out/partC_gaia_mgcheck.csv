@@ -1,0 +1,25 @@
+star,quantity,source,value,n_ctrl,ctrl_median,percentile,frac_as_extreme,outlier
+T,MG_logg_failure,Gaia DR4,3.895,175,4.1035576,9.714285714285714,0.22285714285714286,
+T,cafe_gspspec_calib|MGmatched,Gaia DR4,0.03603907,1660,0.0585942905,43.373493975903614,,False
+T,sife_gspspec_calib|MGmatched,Gaia DR4,-0.17348315,494,-0.00303125485,18.218623481781375,,False
+T,tife_gspspec_calib|MGmatched,Gaia DR4,0.3757172,447,0.23617724,65.77181208053692,,False
+T,sfe_gspspec_calib|MGmatched,Gaia DR4,-0.40163803,162,0.043500514500000004,0.0,,True
+T,fem_gspspec_calib|MGmatched,Gaia DR4,-0.2772548,1661,-0.058274828,11.258278145695364,,False
+T,feiim_gspspec_calib|MGmatched,Gaia DR4,-0.33043852,712,-0.068493165,26.96629213483146,,False
+T,nafe_gspspec_calib|MGmatched,Gaia DR4,-0.2947016,34,0.223619115,5.88235294117647,,False
+S1,MG_logg_failure,Gaia DR4,2.688,1049,4.07405,0.0,0.0,
+S1,cafe_gspspec_calib|MGmatched,Gaia DR4,-0.18336287,25,0.0129804965,16.0,,False
+S1,sife_gspspec_calib|MGmatched,Gaia DR4,-0.34033352,0,,,,False
+S1,tife_gspspec_calib|MGmatched,Gaia DR4,-0.079875626,1,0.034712214,,,False
+S1,crfe_gspspec_calib|MGmatched,Gaia DR4,-0.021402858,0,,,,False
+S1,sfe_gspspec_calib|MGmatched,Gaia DR4,0.0901327,0,,,,False
+S1,fem_gspspec_calib|MGmatched,Gaia DR4,-0.8433295,25,0.11937034,0.0,,False
+S2,MG_logg_failure,Gaia DR4,1.49,1248,3.97094785,0.0,0.0,
+S2,cafe_gspspec_calib|MGmatched,Gaia DR4,-0.1353087,0,,,,False
+S2,tife_gspspec_calib|MGmatched,Gaia DR4,-0.062900536,0,,,,False
+S2,crfe_gspspec_calib|MGmatched,Gaia DR4,0.5763383,0,,,,False
+S2,ndfe_gspspec_calib|MGmatched,Gaia DR4,-0.22809187,0,,,,False
+S2,nife_gspspec_calib|MGmatched,Gaia DR4,0.14556845,0,,,,False
+S2,fem_gspspec_calib|MGmatched,Gaia DR4,-1.3995998,0,,,,False
+S3,MG_logg_failure,Gaia DR4,5.134,1568,4.033075650000001,97.32142857142857,0.049107142857142856,
+S4,MG_logg_failure,Gaia DR4,5.023,3401,4.4006643,80.03528374007645,0.4322258159364893,
