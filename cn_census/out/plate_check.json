@@ -1,0 +1,21 @@
+{
+ "n_ctrl_spectra": 588,
+ "member_spectra": 31,
+ "member_plates": 30,
+ "ctrl_of_members": {
+  "n": 348,
+  "median_res": 0.003050919117593409,
+  "frac_strong": 0.0028735632183908046,
+  "n_strong": 1
+ },
+ "ctrl_of_nonmembers": {
+  "n": 240,
+  "median_res": -0.008557637440940381,
+  "frac_strong": 0.004166666666666667
+ },
+ "spearman_member_vs_plate": {
+  "rho": -0.08750000000000001,
+  "p": 0.6397426728359817
+ },
+ "members_per_plate_max": 2
+}

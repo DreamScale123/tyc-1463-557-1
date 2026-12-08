@@ -1,0 +1,29 @@
+# LOG (agent cnblind)
+
+- 16:35:18 UTC start (start_time 1796747718). Read task + AGENT_BRIEF.
+- 16:36 loaded ONLY allowed columns of gravcensus/out/lamost_stars.csv -> work/stars.pkl (1,268,585 rows). Column `ks` is empty for all rows (not used). `plx4/plx4_err` filled for only 43,516 rows (selection unknown -> NOT used; DR4 fetched myself).
+- 16:37 started streaming LAMOST DR10 v2.0 LRS stellar catalogue (www.lamost.org catdl, 1.01 GB gz, 1 connection), keeping only rows whose gaia_source_id is in the input list -> work/lamost_dr10_match.csv. Source of obsid/snru/snrg/plan/spid/fiber.
+- 16:38 preliminary DR3 ridge (scripts/s03_presel.py) only to decide which stars need DR4 values (no spectra touched).
+- ESA window (one connection, sequential requests):
+  - 16:38:33 sync tap_schema.columns for gaiadr4.gaia_source, dr3_neighbourhood: OK
+  - 16:38:50 sync tap_schema.tables gaiadr4.nss%: OK
+  - 16:39-16:43 three async upload jobs REJECTED by the server because MY upload file was CSV (server needs VOTable). Not an archive failure; my error. Retried with VOTable.
+  - 16:43:27 async upload of 26,106 DR3 ids (all with prelim DR3 depth>=0.5 mag below + 5000 random |depth|<0.25 + 3000 random 0.25-0.5 below) joined dr3_neighbourhood -> gaia_source: OK (60 s, 26,567 rows) -> work/dr4_main.csv
+  - 16:45 nss_two_body_orbit join: OK; nss_non_linear_spectro: proxy disconnect, retried once 16:46 OK; nss_acceleration_astro: OK
+  - 16:45 spot-check of 20 random catalogue stars in gaiadr3.gaia_source and gaiadr4 (via dr3_neighbourhood): OK
+  - 16:46:31 touched esa_done. No further requests to gea.esac.esa.int after this time.
+- 16:48 catalogue stream measured at ~100 kB/s (1 GB would take ~3 h): killed at ~60k matched rows; switching to LAMOST SQL interface (sql/q) by gaia_source_id lists.
+- 16:52:02 CRITERIA.md fixed, sha256 676cd7b3a9813049942c9e4ba8f2ae9cf4287344c639ea1e4291c0bcc26a6240 . No too-faint spectrum downloaded or measured before this point (only 50 random NORMAL spectra were downloaded for the rate test, not measured). Rate test: 50 spectra / 42 s on 1 connection, 58 kB each.
+- 16:53 SQL lookups slower than expected (~400 ids/15 s): normal pool reduced to 16,000 (12,000 drawn with weight = number of depth3>=0.75 stars within teff+-150, feh+-0.15, bprp+-0.03 of each normal, i.e. importance-sampled to the too-faint parameter distribution, + 4,000 random normals); above-ridge pool 3,000. No spectra involved.
+- 16:53 too-faint list: 169 stars pass depth3>=0.75, depth4(c4)>=0.75 and DR4 quality; 131 also pass DR10 chosen-spectrum cuts (80 if c4 were not applied). Started download of their 248 spectra (chosen + repeats with snru>=5).
+- 16:57 matching done: n=131 too-faint (pre-usability), M=20; teff-matched 2589, colour-matched 2601 (union 3388) from 10,351 cut-passing normals; dose bins 300 each (>=0.75 bin: 206 available). Downloading 5,005 spectra.
+- 16:57 FEASIBILITY GATE: 129 of 131 too-faint stars have usable blue spectra (2 fail the 90%-good-pixel rule) >= 15: pass. Comparison: 2589 (teff) / 2601 (colour) matched normals queued (>= 2000 required; usable count to be confirmed after download). Proceeding.
+- 17:02 same-plate lookup done (961 neighbour spectra for 131 stars; median 8 per star). Second download thread started (same-plate list, then dose/normal list in reverse order).
+- 17:02 LAMOST spot-check of 20 table rows vs DR10 catalogue: teff/logg/feh/snr equal the DR10 values exactly for single-spectrum stars (15/20); for multi-spectrum stars table teff/feh/logg are within a few K / 0.04 dex of one DR10 row (combined value) and snr = max snrg. Gaia columns (G, BP, RP, bprp, plx, plx_err, ruwe, ipd, nss, ra, dec, b) equal gaiadr3 exactly for 20/20. I use DR10 per-spectrum values for all cuts/matching anyway.
+- 17:11 literature check done (~15 min, summary in RESULTS.md). SIMBAD (Harvard) for 131 too-faint: 91 no object within 5", 30 '*', 8 'Em*' (all from Zhang+2023 ApJS 264,17 LAMOST/TESS list), 1 EB* (CRTS J072136.0+403327), 1 PM*. GALEX AIS lookups running (VizieR Harvard ASU, 1 connection).
+- 17:47 all 6,070 required spectra downloaded (356 MB in raw/; 2 transient errors, retried OK). Downloaders stopped.
+- 17:30-17:50 measured all spectra (scripts/s19, s20); analysis s21 (main), s22 (breaks), s23/s25 (figures), s24 (tables), s26 (GALEX), s27-s30 (exploratory: CN-strong vs other too-faint, [Fe/H] strata, temperature sensitivity, robustness). All exploratory items are labelled as not pre-registered in RESULTS.md.
+- Main result (pre-registered rule): teff matching 13/129 vs 7/2545 (p=2.5e-13); colour matching 12/129 vs 5/2555 (p=4.6e-13).
+- Deviations from CRITERIA: none in the rules. Sample-size adjustments made before any spectrum was measured: the normal pool was 16,000 (importance-sampled) instead of 40,000 random, because the SQL lookups were slow. Same-plate neighbours were up to 8 as written.
+- Hosts used: www.lamost.org (catalogue stream aborted; SQL interface; spectra; max 2 connections), gea.esac.esa.int (16:38-16:46 only), simbad.cfa.harvard.edu, vizier.cfa.harvard.edu (GALEX II/335), web search. No host refused.
+- 17:55 RESULTS.md, results.json, members.csv, normals.csv written. Grade A (see RESULTS.md for caveats).

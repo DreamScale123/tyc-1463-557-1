@@ -1,0 +1,121 @@
+{
+ "F_by_origin": [
+  {
+   "cn_strong": false,
+   "astrometry_origin": "all_source_astrometry",
+   "n": 6
+  },
+  {
+   "cn_strong": false,
+   "astrometry_origin": "nss_acceleration_astro",
+   "n": 2
+  },
+  {
+   "cn_strong": false,
+   "astrometry_origin": "nss_two_body_orbit",
+   "n": 8
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "all_source_astrometry",
+   "n": 20
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "no DR4 row",
+   "n": 1
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "nss_acceleration_astro",
+   "n": 1
+  }
+ ],
+ "A_by_origin": [
+  {
+   "cn_strong": false,
+   "astrometry_origin": "all_source_astrometry",
+   "n": 54
+  },
+  {
+   "cn_strong": false,
+   "astrometry_origin": "no DR4 row",
+   "n": 32
+  },
+  {
+   "cn_strong": false,
+   "astrometry_origin": "nss_acceleration_astro",
+   "n": 1
+  },
+  {
+   "cn_strong": false,
+   "astrometry_origin": "nss_two_body_orbit",
+   "n": 5
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "all_source_astrometry",
+   "n": 4
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "no DR4 row",
+   "n": 1
+  },
+  {
+   "cn_strong": true,
+   "astrometry_origin": "nss_acceleration_astro",
+   "n": 1
+  }
+ ],
+ "D4 0.65-0.75": {
+  "n_decidable": 8,
+  "n_cn_strong": 3,
+  "frac": 0.375,
+  "wilson": [
+   0.13684175946152105,
+   0.6942621454161981
+  ],
+  "n_nss": 0
+ },
+ "D4 >= 0.75": {
+  "n_decidable": 20,
+  "n_cn_strong": 18,
+  "frac": 0.9,
+  "wilson": [
+   0.6989617935882066,
+   0.9721341060158468
+  ],
+  "n_nss": 0
+ },
+ "D4 < 0.65": {
+  "n_decidable": 68,
+  "n_cn_strong": 3,
+  "frac": 0.04411764705882353,
+  "wilson": [
+   0.0151163456535321,
+   0.12187392182380694
+  ],
+  "n_nss": 12
+ },
+ "F_all_source_only": {
+  "n": 26,
+  "n_cn_strong": 20,
+  "wilson": [
+   0.5794807424804321,
+   0.8896630031632332
+  ]
+ },
+ "F_all_source_D4ge0.75": {
+  "n": 20,
+  "n_cn_strong": 18,
+  "wilson": [
+   0.6989617935882066,
+   0.9721341060158468
+  ]
+ },
+ "N_with_DR4": {
+  "n": 46,
+  "n_nss": 1
+ }
+}

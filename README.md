@@ -1,10 +1,13 @@
 # TYC 1463-557-1 and four similar stars
 
-> **Status, 8 December 2026.** The note has been through two rounds of independent re-checks, each derived
-> blind and compared with it afterwards (`recheck/`, and "What the re-checks changed" below). The second round
-> covered the companion limits, the comparison with post-interaction classes and the abundances
-> (`interaction/`). Where it disagreed with the first pass, the more cautious value is used here and in the
-> note. Nothing here has been peer reviewed.
+> **Status, 8 December 2026, second revision.** New today: a census of the CN band at 3883 Å in LAMOST
+> low-resolution spectra (`cn_census/`), a second count made blind to the first (`cn_blind/`) and a check of one
+> member in an SDSS spectrum (`cn_sdss/`). Near-solar-metallicity dwarfs that lie 0.75 mag or more below the main
+> sequence are CN-strong far more often than dwarfs of normal luminosity (see "A shared chemical signature").
+> TYC 1463-557-1 has no blue spectrum, so whether it shares the signature is not known. Earlier the note went
+> through two rounds of independent re-checks, each derived blind and compared with it afterwards (`recheck/`,
+> and "What the re-checks changed" below). Where a re-check disagreed with the first pass, the more cautious
+> value is used here and in the note. Nothing here has been peer reviewed.
 
 Queries, code and tables behind a one-page note that asks for two high-resolution optical spectra
 (`note/TYC-1463-557-1-note.pdf`).
@@ -28,7 +31,9 @@ needs as much helium as the most helium-rich globular-cluster stars have, or mor
 metallicity. Or they are normal-size stars with about half their light
 missing at every wavelength from 0.5 to 4.6 µm and not re-emitted, or with a distance error not yet found
 (log g ≈ 4.45). A spectrum at R ≳ 40,000 and S/N ≳ 100 tests the gravity, the metallicity, and whether the
-surface carries processed material (C, N, Na, Ba, Li). No such spectrum exists in the ESO, Keck, CADC or GALAH
+surface carries processed material (C, N, Na, Ba, Li). Gravity gives mass over radius squared, so it tests the
+first reading against the other two; it cannot separate the second from the third, which differ in mass and
+mean density. No such spectrum exists in the ESO, Keck, CADC or GALAH
 archives.
 
 The likeliest outcome is ordinary: a measurement fault not yet caught, or a rare kind of small star. The
@@ -40,6 +45,44 @@ out to be a spectroscopic binary whose orbit had spoiled the Gaia DR1 parallax. 
 first thing checked here (see "Distance" below).
 
 The claim is only that the five stars are unexplained by the checks listed.
+
+## A shared chemical signature (added 8 December)
+
+The stars of this kind that have blue spectra share a strong CN band.
+
+- **First census (`cn_census/`).** In LAMOST DR10 low-resolution spectra, among dwarfs with [Fe/H] > −0.4 that
+  lie 0.75 mag or more below a metallicity-dependent main sequence on Gaia DR4 parallaxes, 19 of 22 are
+  CN-strong at 3883 Å. Among 7,994 dwarfs of normal luminosity it is 10. The 27 members (`cn_census/members.csv`,
+  with 7 edge cases at 0.65–0.75 mag) also show the CN band at 4216 Å, stronger Na D (3σ as a group), a normal
+  G band (CH), and normal iron, barium and strontium features. Five with LAMOST medium-resolution spectra read
+  [N/Fe] ≈ +0.3 (controls +0.08). They show no radial-velocity variation, and 24 have single-star DR4
+  astrometry. Of 16 CN-normal stars that looked this faint on DR3 parallaxes, 13 are not this faint on DR4
+  parallaxes, and 8 of those have DR4 orbital solutions: the CN-normal too-faint stars were mostly binaries with
+  spoiled DR3 parallaxes.
+- **Second count, blind (`cn_blind/`).** A second analysis was given the question and not the first one's
+  numbers, star list or band definition. Its criteria were fixed, with a recorded hash, before any too-faint
+  spectrum was downloaded. It finds 13 of 129 too-faint dwarfs CN-strong against 7 of 2,545 dwarfs of normal
+  luminosity matched in temperature, metallicity and signal-to-noise (one-sided Fisher p = 2.5 × 10⁻¹³; 12 of 129
+  against 5 of 2,555 when matched on Gaia colour). Its main-sequence line has no metallicity term, so 117 of
+  its 129 are mildly metal-poor dwarfs (−0.4 to −0.2) that sit below it for the ordinary reason; 3 of those are
+  CN-strong. At [Fe/H] > −0.2 it is 10 of 12 against 1 of 215. That split was made after the main count. The
+  CN-strong fraction is at most 0.7% in every shallower bin of depth and rises only at 0.75 mag. The excess
+  survives same-plate controls, repeat spectra (3 of 4), a false band 140 Å away and Ca II K.
+- **Comparison of the two (`cn_blind/lead_check/`).** A third measurement of the band on the blind count's
+  spectra, with different windows and no model, picks the same 13 stars. Nine of the 13 are in the first
+  census's list and 4 are new. Every first-census star that passed the blind cuts was CN-strong again (9 of 9).
+- **A second instrument, one star (`cn_sdss/`).** One member (Gaia DR3 1021249390839501184) has a SEGUE-1
+  spectrum from 2006. Measured against 599 dwarfs from other plates and 239 on its own plate, its CN 3883 is
+  8.6σ high (8.5σ in LAMOST), with CN 4216 and Na D high and CH, Ca K, Mg b and iron normal.
+- **The five.** S1 is a member (CN index +0.63 mag). S2 has no low-resolution spectrum; its medium-resolution
+  [N/Fe] of +0.51 makes it a probable member. S3 and S4 have no blue spectrum. TYC 1463-557-1 has no spectrum
+  blueward of 4,950 Å, and its medium-resolution [N/Fe] of +0.17 is reached by 15% of normal stars. It is
+  undecided, which is what the requested spectrum would settle.
+
+We found no published class that combines near-solar metallicity, a position about a magnitude below the main
+sequence and strong CN with normal CH and barium (`cn_census/GATE.md` and `cn_blind/RESULTS.md` list the
+nearest classes and how they differ). That is a statement about our search, not a claim that none exists.
+The band says the surfaces are probably nitrogen-rich. It does not explain why the stars are faint.
 
 ## Check the basics in two minutes
 
@@ -61,6 +104,9 @@ single stars cluster about 0.2 mag fainter than that.
 | Folder | Contents |
 |---|---|
 | `note/` | The one-page note, its figure and the scripts that build them. |
+| `cn_census/` | First census of the CN 3883 Å band in LAMOST low-resolution spectra of too-faint and normal dwarfs. `GATE.md` and `CRITERIA.md` were written before measurement; `RESULTS.md` has the answer and marks what was decided afterwards; `members.csv` lists the 27 members and 7 edge cases with every index; `residue.csv` lists the too-faint stars without the band; `scripts/`, `out/` and `figs/` hold the code and small outputs. |
+| `cn_blind/` | The second, blind count: `CRITERIA.md` (fixed first, hash in `LOG.md`), `RESULTS.md`, `members.csv` (every too-faint star with all measurements and flags), `normals.csv` (the matched normal dwarfs), `scripts/`, `figs/`. `lead_check/` holds a third, model-free measurement of the band on the same spectra and the star-by-star comparison with the first census. |
+| `cn_sdss/` | The CN band of one member in an SDSS (SEGUE-1) spectrum, against SEGUE-1 dwarfs from other plates and from the same plate. `RULES.md` was written first. |
 | `five_stars.csv` | Position, photometry, distance, deficit against both reference lines, metallicity, kinematics and distance-refit summary for the five stars. Built by `make_five_stars.py`. |
 | `recheck/` | Reports of two independent re-checks of the note. Each checker worked from the selection rules and raw catalogue pulls, derived every number blind, and only then compared with the note. `gaia_side.md` covers Gaia; `external_catalogues.md` covers everything else. They audit the note as it stood before correction (first commit of this repository). `companions/` and `abundances/` are the second round (8 December): blind re-derivations of `interaction/`, each with its criteria, report, code, small outputs and the list of first-pass claims it was compared with (`CLAIMS.md`). |
 | `gravity_census/` | A calibrated gravity test on 972,546 LAMOST dwarfs and 116,667 APOGEE dwarfs: does the spectrum-only gravity of a too-faint star follow its faintness (compact star) or not (light missing, or wrong distance)? `CRITERIA.md` was written first; `RESULTS.md` has the answer; `out/lamost_selected_stars.csv` lists the 1,893 too-faint stars. |
@@ -224,6 +270,19 @@ main-sequence + white-dwarf binaries beyond the limits above.
 - Three of the five were first found in LAMOST, more than its share of the sky predicts (chance about 3%).
 - The gravity census has not had an independent second pass; its sample counts, classes and S1's row were
   re-counted from its star table.
+- The two CN counts are not independent data. Both use LAMOST DR10 low-resolution spectra and Gaia parallaxes,
+  and 9 of the blind count's 13 CN-strong stars are stars the first census had already found. What the second
+  count tests is the selection and the band measurement. A census in a second instrument has not been done; one
+  star has been checked in SDSS.
+- The CN class is small: 27 members in the first census, 13 CN-strong stars in the blind count. Only 4 of the 13
+  have a repeat spectrum. The blind count's metallicity split (10 of 12 at [Fe/H] > −0.2) is post hoc. At
+  R ≈ 1,800 a strong CN band with a normal G band points to nitrogen, but carbon and nitrogen are not measured
+  separately.
+- Whether TYC 1463-557-1 belongs to the CN class is not known. Nor is the reason these stars are faint.
+- In `cn_census/`, `cn_blind/` and `cn_sdss/` the scripts are the working scripts as they were run. Paths that
+  begin `WORKDIR/` point at downloaded spectra and catalogue pulls that are not included (about 1.8 GB), and at
+  tables from earlier steps (`WORKDIR/gravcensus` is `gravity_census/` here). They document what was done and
+  will not run unchanged from a fresh clone; the fetch scripts say what was downloaded.
 - The scripts are the working scripts as they were run, with paths rewritten to this layout. Run them from the
   repository root. The bulk query results (about 450 MB) are not included; the queries that produce them are.
   Only `census/epoch/refit.py` has been re-run from this layout.
@@ -235,7 +294,7 @@ working notes, and the author chose the questions. Treat it accordingly and chec
 
 ## Data sources
 
-Gaia DR2, DR3 and DR4 (ESA/Gaia/DPAC), LAMOST DR10 and DR11, SDSS-V DR19 (for S1), APOGEE DR17 (SDSS-IV,
+Gaia DR2, DR3 and DR4 (ESA/Gaia/DPAC), LAMOST DR10 and DR11, SDSS-V DR19 (for S1), SDSS DR18 SEGUE-1 spectra (for `cn_sdss/`), APOGEE DR17 (SDSS-IV,
 as a control sample), GALAH DR4, GALEX, 2MASS,
 AllWISE, IRAS, AKARI, Planck PCCS2, ROSAT 2RXS, eROSITA eRASS1, TESS, Harvard DASCH, the Dartmouth
 helium-enhanced isochrones (Zenodo 13810675), and the VizieR, SDSS SkyServer, ESO, KOA and CADC archive

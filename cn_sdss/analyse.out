@@ -1,0 +1,13 @@
+member: SSPP Teff 5577 logg 4.37 [Fe/H] -0.32 S/N 42, S/N per pixel at 3900 A 16.7, wmin 3811, rv 39.0 (pipeline z 26.2)
+comparison stars: other plates 599, same plate 239; median S/N at 3900 A: other 14.6, same plate 16.1
+index         member expected   excess scatter       z | rank among other-plate / same-plate comparison stars
+CN3883         0.530    0.166   +0.364   0.042    +8.6 | above 588 of 588 (max other 0.259, p99 0.139) ; above 236 of 236 same-plate (max 0.168, median +0.003)
+CN3883head     0.284    0.011   +0.273   0.044    +6.3 | above 587 of 588 (max other 0.343, p99 0.185) ; above 236 of 236 same-plate (max 0.249, median -0.005)
+CN4216         0.010   -0.071   +0.081   0.010    +7.9 | above 580 of 580 (max other 0.061, p99 0.032) ; above 236 of 236 same-plate (max 0.063, median +0.000)
+CH4300         0.294    0.310   -0.016   0.014    -1.2 | above 79 of 589 (max other 0.097, p99 0.040) ; above 29 of 236 same-plate (max 0.064, median -0.001)
+CaK            1.149    1.153   -0.004   0.049    -0.1 | above 268 of 587 (max other 0.278, p99 0.165) ; above 125 of 235 same-plate (max 0.201, median -0.008)
+NaD            0.119    0.066   +0.052   0.011    +4.7 | above 588 of 589 (max other 0.059, p99 0.038) ; above 238 of 238 same-plate (max 0.030, median -0.006)
+Mgb            0.152    0.143   +0.010   0.014    +0.7 | above 432 of 589 (max other 0.055, p99 0.037) ; above 173 of 236 same-plate (max 0.045, median +0.000)
+Fe5270         0.070    0.070   +0.000   0.006    +0.0 | above 298 of 588 (max other 0.025, p99 0.019) ; above 117 of 236 same-plate (max 0.031, median +0.000)
+Fe5335         0.059    0.060   -0.001   0.005    -0.2 | above 266 of 588 (max other 0.032, p99 0.019) ; above 104 of 236 same-plate (max 0.035, median +0.000)
+Hbeta          0.073    0.082   -0.009   0.007    -1.3 | above 85 of 589 (max other 0.031, p99 0.024) ; above 21 of 236 same-plate (max 0.026, median +0.002)
