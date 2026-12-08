@@ -1,0 +1,21 @@
+Mon Dec  7 23:55:56 UTC 2026 inject T e0 done (539s elapsed)
+# LOG (recheck_comp)
+- 23:46:57 UTC start. Own TAP client (scripts/tap.py, UA astro-archive-client/1.0).
+- Epoch-astrometry column meanings: DR4 data model page 25.3.1 (the table is DataLink-only, not in tap_schema.columns; saved dl/gaia/dm_epoch_astrometry.txt).
+- CRITERIA.md written before any fit/limit.
+- fit_real.py: my 5-par fit reproduces DR4 parallax/pm to <0.0005 mas and chi2 to <0.3%; N_ccd == astrometric_n_good_obs_al for all five.
+- inject.py validated against brute-force refits (validate_inject.py): identical to 3 decimals.
+- Data server probe 1 (EPOCH_RV): HTTP 500 'Unknown retrieval type' (my wrong name). Correct name per data model: EPOCH_PARAMETERS_RVS_SINGLE.
+- DECISION (logged deviation, before any epoch-RV data): in the summary-statistics RV fallback, a star whose real chi2 p-value is already < 1e-3 (S4: p = 1.2e-4, just above the 1e-4 threshold) would flag almost ANY injected signal, which is anti-conservative. For such stars the summary-mode RV test is switched off (no RV exclusion) unless epoch RVs allow the pre-set 5-sigma clipping.
+- 00:13 data-server probe 2 (EPOCH_PARAMETERS_RVS_SINGLE): HTTP 500, see dl/epochrv/probe2.bin
+- 00:16 IR control query with 2MASS LEFT JOINs ran >10 min without result; killed. Switching control-sample colours to Gaia x AllWISE (integer-key join, as in an earlier query): G-W1, G-W2, W1-W2; 2MASS for the targets from VizieR (II/246) and reported against the same control via G-W1 only. Deviation from CRITERIA sec 4 (G-Ks, J-Ks dropped from the control test) logged here before any IR result was seen.
+- 00:21 MS companion: all five targets sit 2.5-3.1 sigma BELOW the control's median M_G at fixed BP-RP (Gaia DR4 mh -0.25..-0.43; control is mixed metallicity/evolution). The primary-alone M_G test therefore excludes companions for a reason unrelated to companions; it is reported but NOT used for the conservative limit (post-hoc decision, stated in RESULTS). Used: the more permissive of (a) colour-shift test and (b) primary-alone colour test.
+- 00:35 data-server probe 3 (EPOCH_PARAMETERS_RVS_SINGLE, DATAMODEL_GAIA, CSV)
+- 00:35 data-server probe 3 (EPOCH_PARAMETERS_RVS_SINGLE, DATAMODEL_GAIA, CSV): HTTP 200, 64661 bytes -> dl/epochrv/epoch_rvs_dr4.csv. Epoch RVs available: switching RV test to CRITERIA epoch mode (G1) as pre-specified.
+- 00:40 Epoch RVs parsed: valid transits T 29, S1 32, S2 49 (1 invalid, reason 512), S3 47, S4 38; obs_time_rv epochs agree with my own OBMT->TCB RVS times (rvs_times.py) to <0.001 yr (independent check of that conversion).
+- 00:41 G1 on real data (scripts/rv_epoch.py): no star detected. p = 0.956 (T), 0.9994 (S1), 0.0029 (S2), 0.54 (S3; 1 point clipped: -51.5+-9.8 km/s), 0.35 (S4; 1 point clipped: -132.9+-20.8 km/s). Because S4 is not detected in epoch mode, the summary-mode switch-off for S4 (logged 00:0x) no longer applies; epoch mode is the CRITERIA-preferred test and is now the PRIMARY RV result. Summary-mode maps kept as out/fractions_summary.json for comparison.
+- 00:42 Injection for G1 uses the same seeds/orientations as the astrometric injection (so 'any' = per-orientation OR of A1, A2, RV, RV2). Note: 5-sigma MAD clipping removes periastron spikes of eccentric orbits, so epoch-mode RV ranges shrink more with e than the summary emulation did (S1 e=0.3: 298 d vs 1447 d). This is the pre-specified test; reported as is.
+- 00:44 evaluate.py extended with 'epoch' mode (no change to the summary path). summarize.py: the '1 d to 100 yr' window uses the bracketing grid points (0.95 d and 41,580 d = 113.8 yr), i.e. conservative.
+- 00:41 Part A written to RESULTS.md (epoch-mode RV primary); results.json rebuilt. Opening CLAIMS.md only now.
+- 00:43 Part B check of C6: queried LAMOST DR9 LRS (external.lamost_dr9_lrs, 5" cones). T, S2, S3, S4: none; S1: one LRS spectrum 2018-01-05 (z-based v = -49.5 +- 3.5 km/s, no zero-point control; NOT used). Part A unchanged.
+- 00:47 Part B table, Part C sentences and limitations appended to RESULTS.md. Read interaction/scripts companion.py, short_period.py, uv_limit.py, partC_lamost.py, lam_ctrl.sh only to explain disagreements C1-C3, C6, C7. No Part A bug found; Part A unchanged.

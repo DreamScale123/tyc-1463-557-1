@@ -1,0 +1,65 @@
+{
+ "dr4": [
+  {
+   "source_id": 817780125554614912,
+   "vbroad_origin": "all_source_rvs",
+   "vbroad": 9.30408,
+   "vbroad_error": 1.5755765,
+   "vbroad_nb_transits": 9.0,
+   "vbroad_invalid_reason": 0
+  },
+  {
+   "source_id": 369906845803082880,
+   "vbroad_origin": NaN,
+   "vbroad": NaN,
+   "vbroad_error": NaN,
+   "vbroad_nb_transits": NaN,
+   "vbroad_invalid_reason": 0
+  },
+  {
+   "source_id": 5040370900425205760,
+   "vbroad_origin": NaN,
+   "vbroad": NaN,
+   "vbroad_error": NaN,
+   "vbroad_nb_transits": NaN,
+   "vbroad_invalid_reason": 0
+  },
+  {
+   "source_id": 1247688175582546688,
+   "vbroad_origin": NaN,
+   "vbroad": NaN,
+   "vbroad_error": NaN,
+   "vbroad_nb_transits": NaN,
+   "vbroad_invalid_reason": 0
+  },
+  {
+   "source_id": 4991372058087030144,
+   "vbroad_origin": NaN,
+   "vbroad": NaN,
+   "vbroad_error": NaN,
+   "vbroad_nb_transits": NaN,
+   "vbroad_invalid_reason": 0
+  }
+ ],
+ "all": {
+  "n": 24783,
+  "median": 8.622911,
+  "p16": 6.108984912,
+  "p84": 17.28745344,
+  "pct_S1": 57.224710487027394
+ },
+ "normal |dMG|<0.3": {
+  "n": 7703,
+  "median": 8.072762,
+  "p16": 6.013229032,
+  "p84": 12.030610079999999,
+  "pct_S1": 65.66272880695833
+ },
+ "normal, >=15 transits": {
+  "n": 3395,
+  "median": 7.7221975,
+  "p16": 5.861737000000001,
+  "p84": 11.62065752,
+  "pct_S1": 69.80854197349042
+ }
+}

@@ -1,9 +1,10 @@
 # TYC 1463-557-1 and four similar stars
 
-> **Status, 7 December 2026.** Two independent re-checks of the note are done and their corrections are in
-> (`recheck/`, and "What the re-checks changed" below). Added later the same day, with one pass only and no
-> independent re-check: companion limits, a comparison with post-interaction classes and an abundance check
-> (`interaction/`); the note was revised to include them. Nothing here has been peer reviewed.
+> **Status, 8 December 2026.** The note has been through two rounds of independent re-checks, each derived
+> blind and compared with it afterwards (`recheck/`, and "What the re-checks changed" below). The second round
+> covered the companion limits, the comparison with post-interaction classes and the abundances
+> (`interaction/`). Where it disagreed with the first pass, the more cautious value is used here and in the
+> note. Nothing here has been peer reviewed.
 
 Queries, code and tables behind a one-page note that asks for two high-resolution optical spectra
 (`note/TYC-1463-557-1-note.pdf`).
@@ -23,10 +24,11 @@ are probably metal-poor after all. Five remain, about 1 in 26,000. `five_stars.c
 Unless the survey metallicities are wrong, three readings are left. These may be compact stars of normal
 mass (R ≈ 0.65–0.7 R☉ at 5,700 K, log g ≈ 4.7–4.8), which no single-star model of this metallicity produces.
 They may be compact stars of low mass, as a helium-rich star would be (about 0.5 M☉, log g ≈ 4.45–4.55), which
-needs more helium than any known population has. Or they are normal-size stars with about half their light
+needs as much helium as the most helium-rich globular-cluster stars have, or more, at ten times their
+metallicity. Or they are normal-size stars with about half their light
 missing at every wavelength from 0.5 to 4.6 µm and not re-emitted, or with a distance error not yet found
 (log g ≈ 4.45). A spectrum at R ≳ 40,000 and S/N ≳ 100 tests the gravity, the metallicity, and whether the
-surface carries processed material (C, N, Ba, Li). No such spectrum exists in the ESO, Keck, CADC or GALAH
+surface carries processed material (C, N, Na, Ba, Li). No such spectrum exists in the ESO, Keck, CADC or GALAH
 archives.
 
 The likeliest outcome is ordinary: a measurement fault not yet caught, or a rare kind of small star. The
@@ -60,9 +62,9 @@ single stars cluster about 0.2 mag fainter than that.
 |---|---|
 | `note/` | The one-page note, its figure and the scripts that build them. |
 | `five_stars.csv` | Position, photometry, distance, deficit against both reference lines, metallicity, kinematics and distance-refit summary for the five stars. Built by `make_five_stars.py`. |
-| `recheck/` | Reports of two independent re-checks of the note. Each checker worked from the selection rules and raw catalogue pulls, derived every number blind, and only then compared with the note. `gaia_side.md` covers Gaia; `external_catalogues.md` covers everything else. They audit the note as it stood before correction (first commit of this repository). |
+| `recheck/` | Reports of two independent re-checks of the note. Each checker worked from the selection rules and raw catalogue pulls, derived every number blind, and only then compared with the note. `gaia_side.md` covers Gaia; `external_catalogues.md` covers everything else. They audit the note as it stood before correction (first commit of this repository). `companions/` and `abundances/` are the second round (8 December): blind re-derivations of `interaction/`, each with its criteria, report, code, small outputs and the list of first-pass claims it was compared with (`CLAIMS.md`). |
 | `gravity_census/` | A calibrated gravity test on 972,546 LAMOST dwarfs and 116,667 APOGEE dwarfs: does the spectrum-only gravity of a too-faint star follow its faintness (compact star) or not (light missing, or wrong distance)? `CRITERIA.md` was written first; `RESULTS.md` has the answer; `out/lamost_selected_stars.csv` lists the 1,893 too-faint stars. |
-| `interaction/` | Are these post-interaction stars? `CRITERIA.md` was written first. `RESULTS.md` has companion limits from Gaia DR4 epoch astrometry and radial velocities (`companion_limits.csv`, maps in `png/`), ultraviolet and infrared limits on hidden companions, control percentiles for 90 abundance, activity, gravity and velocity quantities (`abundance_table.csv`), the helium a single star would need, and a verdict per class. `s1_aspcap_abund.md` adds S1's SDSS-V abundances with a control sample. One pass only. |
+| `interaction/` | Are these post-interaction stars? `CRITERIA.md` was written first. `RESULTS.md` has companion limits from Gaia DR4 epoch astrometry and radial velocities (`companion_limits.csv`, maps in `png/`), ultraviolet and infrared limits on hidden companions, control percentiles for 90 abundance, activity, gravity and velocity quantities (`abundance_table.csv`), the helium a single star would need, and a verdict per class. `s1_aspcap_abund.md` adds S1's SDSS-V abundances with a control sample. This is the first pass; `recheck/companions/` and `recheck/abundances/` say what did and did not reproduce. |
 | `census/` | The all-sky count. `CRITERIA.md` was written before the query result was opened and records every later change. `query.adql` and `fetch.py` pull the sample; `analyse.py` fits the colour–metallicity ridge and flags stars; `lowv.py` and `vet.py` run the second count (≥ 52% short, tangential speed < 60 km/s) and vet its 38 stars (`lowv_vet.csv`); `cand.py` and `uv.py` build the candidate tables with GALEX and WISE; `deficit_reference.py` measures each deficit against the median and against the single-star sequence; `sixth_star/` holds the checks on a slightly milder sixth case; `uvw.py` tests for shared space motion; `arch_search.py` and `arch_control.py` search the spectrum archives. |
 | `census/epoch/` | Distance test on Gaia DR4 individual astrometric measurements. `fetch_ea.sh` downloads them, `refit.py` refits the parallax in subsets of the data and searches for acceleration and periodic wobble. The DR4 measurements for the five stars are in `data/`. |
 | `plxfit/` | The fitting library used by `refit.py`, and the first version of the same test for TYC 1463-557-1. |
@@ -81,20 +83,32 @@ single stars cluster about 0.2 mag fainter than that.
 - **Companions.** RUWE below 1.2 in DR3 and 0.99–1.05 in DR4, no non-single-star solution in DR4, and Gaia
   radial velocities of TYC 1463-557-1 and S1 constant within errors (29 and 32 transits, scatter about
   1 km/s). TYC 1463-557-1 shows no second set of lines in its one LAMOST spectrum. A companion would add light.
-  `interaction/` turns this into limits: a dark 0.6 M☉ companion on a circular orbit is excluded from 1 d to at
-  least a century for each of the five (to 131–443 yr depending on the star, for 90% of orientations or more);
-  no white dwarf hotter than about 15,000 K shows in GALEX (four of the five covered) and no main-sequence
-  companion above 0.35 M☉ in 2MASS. Eccentric orbits were not modelled.
+  `interaction/` and `recheck/companions/` turn this into limits. A dark 0.6 M☉ companion on a circular orbit is
+  excluded from 1 d to 131–306 yr depending on the star (for 90% of orientations or more; the lower of two
+  derivations). At eccentricity 0.9 the upper edge falls to about 110–140 yr for four of the stars and to about
+  60 yr for S4, which drops below a century from e ≈ 0.6. GALEX shows no white dwarf hotter than about
+  12,000 K (four of the five covered; S2 has no GALEX data). Infrared colours exclude a main-sequence companion
+  of 0.36–0.68 M☉. A lighter one can hide, and a near twin is not tested by colours but would make the pair
+  brighter, not fainter.
 - **Past interaction.** Without a companion, the known post-mass-transfer classes do not fit: pre-ELM and
   stripped stars, sub-subgiants, blue lurkers, Ba dwarfs and main-sequence + white-dwarf binaries. A merger is
-  disfavoured, because no channel is known to leave a star below the sequence. A helium-rich single star would
-  need Y ≈ 0.43–0.52 (a linear extrapolation beyond the model grid); the most helium-rich known populations
-  reach about 0.40. A measurement fault is still allowed; none has been identified.
-- **Abundances.** Of 90 quantities compared with matched controls, the ones left unexplained are carbon and
-  nitrogen in S1 and S2. S1 reads [C/Fe] +0.27 and [N/Fe] +0.43 in LAMOST's neural-network abundances (four
-  epochs), and lies above 99% of some 5,500 comparison dwarfs in both elements in SDSS-V ASPCAP, where oxygen
-  and cerium are ordinary. S2 reads +0.22 and +0.51 in LAMOST. TYC 1463-557-1 is normal. Both elements rest on
-  weak molecular lines at this temperature, and barium is unmeasured.
+  disfavoured, because we found no channel that leaves a star below the sequence (first pass only; the
+  re-check did not test mergers). A helium-rich single star would need Y ≈ 0.40–0.50 (both passes extrapolate
+  beyond the model grid, which ends at 0.40). That is as high as or higher than the most helium-rich
+  populations known (Y ≈ 0.38–0.44 in ω Centauri and NGC 2808), which are all about ten times more
+  metal-poor. A measurement fault is still allowed; none has been identified.
+- **Abundances.** S1's carbon and nitrogen depend on the pipeline. ASPCAP fits its one SDSS-V APOGEE spectrum
+  with log g 4.37, [C/Fe] +0.44 and [N/Fe] +0.83, above all of about 2,900 and 99.6% of about 1,300 matched
+  dwarfs, with oxygen, cerium and neodymium ordinary. LAMOST's neural network, which is trained on APOGEE
+  labels, gives [C/Fe] +0.24 to +0.31 and [N/Fe] +0.34 to +0.49 on four optical spectra. Two analyses not tied
+  to ASPCAP's labels disagree: The Payne fits the same APOGEE spectrum with Teff 6,076 K, log g 4.68 and
+  [C/Fe] +0.11 (90th percentile; nitrogen still high), and SPCANet reads normal carbon and nitrogen in the
+  same LAMOST spectra. In a data-driven model of the APOGEE spectrum the carbon excess disappears if log g is
+  set to 4.7, the value a normal-mass star of S1's radius would have; oxygen, which should then also read
+  high, does not. So either S1 is rich in carbon and nitrogen, or its gravity is near 4.7 and the excess is an
+  artefact of fitting it with too low a gravity. S2 reads +0.22 and +0.51 in one LAMOST spectrum through one
+  pipeline. TYC 1463-557-1 is normal. S3 and S4 have no measurement. Barium in S1 is slightly low in one
+  catalogue, so there is no sign of s-process material. Details: `recheck/abundances/RESULTS.md`.
 - **Dust.** The deficit is flat to within 5% from 0.5 to 4.6 µm (G, BP, RP, H, Ks, W2). The GALEX NUV flux is
   used as a metallicity indicator and is not part of this test. Catalogue limits from WISE, IRAS, AKARI and
   Planck put re-emission at about 2% or less of the missing power for a blackbody at 10–50 K and under 0.2%
@@ -117,8 +131,8 @@ single stars cluster about 0.2 mag fainter than that.
   - TYC 1463-557-1 has one LAMOST medium-resolution observation (R ≈ 7,500, one night, S/N ≈ 190). Two
     pipelines give log g = 4.60 and 4.66, between the normal-size and the compact, normal-mass values. Three Gaia RVS
     pipelines give 3.9 to 4.5.
-  - S1 (normal size 4.30–4.40, compact 4.53–4.68) has one SDSS-V DR19 APOGEE spectrum, which gives 4.37, and
-    LAMOST low- and medium-resolution spectra. Twelve published values span 2.7–4.6. In `gravity_census/`,
+  - S1 (normal size 4.30–4.40, compact 4.53–4.71) has one SDSS-V DR19 APOGEE spectrum, which ASPCAP fits with
+    4.37 and The Payne with 4.68, and LAMOST low- and medium-resolution spectra. Published values span 2.7–4.7. In `gravity_census/`,
     its LAMOST low-resolution gravity, calibrated against 972,546 dwarfs, lies 3.4σ from the compact
     prediction and 1.8σ from the normal-size one. Between 1% and 5% of ordinary stars read as low.
   - As a group, 500 milder LAMOST stars (at least 0.5 mag too faint for their temperature and metallicity,
@@ -146,8 +160,42 @@ here and in the note:
 - **Smaller items.** Wobble limit 0.07 mas, not 0.05. Coordinates are now all at epoch 2016. Far-infrared
   limit about 2% at 10–50 K. "Single-lined" now says what was actually observed.
 
-Two items could not be re-fetched by the checkers and rest on a single retrieval: the SDSS-V DR19 values for
-S1 (the SDSS data server refused connections) and the DASCH plate photometry.
+One item could not be re-fetched by the checkers and rests on a single retrieval: the DASCH plate photometry.
+The SDSS-V DR19 values for S1 were re-fetched in the second round and are identical.
+
+### Second round (8 December): companions, classes, abundances
+
+Two more checkers re-derived the results in `interaction/` blind (`recheck/companions/`, `recheck/abundances/`).
+The raw quantities reproduced: astrometric fits, radial-velocity scatter, catalogue abundances and their
+percentiles, radii, the gravity each reading predicts, and the verdicts on the classes that were tested. These
+did not, and are corrected above and in the note:
+
+- **How far out a companion is excluded.** The first pass gave 443, 362 and 362 yr for TYC 1463-557-1, S2 and
+  S3 (circular orbit). The re-check gives 306, 206 and 251 yr. The first pass excluded an orbit when it would
+  have produced more signal than was observed; the re-check required that the orbit be detected outright. S1
+  (241 yr) and S4 (131 yr) agree. The lower value is used for each star.
+- **Eccentric orbits** were not modelled in the first pass. They shorten the range by about a factor of two
+  at e = 0.9, which takes S4 below a century.
+- **Very low-mass companions.** The first pass excluded a 0.08 M☉ companion over continuous ranges up to
+  39–107 yr. The re-check finds gaps at 15–110 d and upper edges of 35–77 yr. That claim is withdrawn.
+- **White-dwarf temperature limit.** From NUV alone the first pass gave 12,100–14,700 K; the re-check, with a
+  wider allowance for the star's own ultraviolet scatter, gives 17,500–19,750 K. With FUV added both give
+  8,000–12,000 K. The limit quoted is now 12,000 K and depends on the FUV non-detections.
+- **Main-sequence companion.** "None above 0.35 M☉" overstated the test, which cannot see a near twin. It
+  excludes 0.36–0.68 M☉.
+- **Radial-velocity scatter.** The 2.05 km/s quoted for S3 uses 44 selected transits; all 47 give 6.45 km/s
+  (2.14 after one outlier is clipped). S4's 21.7 km/s comes from one epoch that Gaia flags as an outlier;
+  without it the scatter is 5.1 km/s and S4 is constant.
+- **"Two independent survey spectra" for S1's carbon and nitrogen.** The spectra are independent; the analyses
+  are not, because the LAMOST network was trained on APOGEE labels. Two analyses on other label scales find
+  normal carbon in the same data, and the excess goes away at log g 4.7.
+- **Helium.** "Above any known population" was wrong. The range needed overlaps the upper end of what is
+  claimed for ω Centauri's metal-rich giants (Hema et al. 2020).
+- **TYC 1463-557-1's nitrogen** sits at the 98th percentile with narrow comparison windows (87th in the first
+  pass, which widened them). It still counts as normal under the rule set in advance.
+
+Not covered by the second round: merger channels, surviving supernova donors, and the white-dwarf side of
+main-sequence + white-dwarf binaries beyond the limits above.
 
 ## Known weaknesses
 
@@ -165,12 +213,14 @@ S1 (the SDSS data server refused connections) and the DASCH plate photometry.
   than the sample allows.
 - Four further stars pass the distance test but are 1.6 to 2.2 times too bright in the ultraviolet, which
   points to low metallicity. They are listed as doubtful in `census/candidates9.csv`.
-- `interaction/` has had one pass and no independent re-check. Its companion maps assume circular orbits and
-  a dark companion. The white-dwarf cooling ages, the GALEX FUV depth and the mass–luminosity coefficients it
-  uses were not re-fetched. The helium figure is a linear extrapolation beyond the model grid. Several
-  robustness tests were added after its criteria were written.
-- The carbon and nitrogen excess in S1 rests on two survey spectra and on weak molecular lines; the SDSS-V
-  values come from one retrieval, and the LAMOST values from a neural network.
+- The companion maps assume a dark companion; a luminous one moves the photocentre less. Range edges are
+  quoted at grid points a factor of 1.22 apart. S2 has no ultraviolet data, so it has no white-dwarf limit.
+  Companions of 0.05–0.1 M☉ are excluded only at short periods.
+- The helium figure extrapolates one model grid beyond its last point (Y = 0.40).
+- Every carbon and nitrogen value is a pipeline label that rests on weak molecular features at this
+  temperature; no line-by-line analysis exists. S1's excess rests on one APOGEE visit and one four-night LAMOST
+  run, and S2's on one spectrum. The test that shows the excess vanishing at higher gravity was run after the
+  blind comparison and has low power.
 - Three of the five were first found in LAMOST, more than its share of the sky predicts (chance about 3%).
 - The gravity census has not had an independent second pass; its sample counts, classes and S1's row were
   re-counted from its star table.
@@ -188,7 +238,8 @@ working notes, and the author chose the questions. Treat it accordingly and chec
 Gaia DR2, DR3 and DR4 (ESA/Gaia/DPAC), LAMOST DR10 and DR11, SDSS-V DR19 (for S1), APOGEE DR17 (SDSS-IV,
 as a control sample), GALAH DR4, GALEX, 2MASS,
 AllWISE, IRAS, AKARI, Planck PCCS2, ROSAT 2RXS, eROSITA eRASS1, TESS, Harvard DASCH, the Dartmouth
-helium-enhanced isochrones (Zenodo 13810675), and the VizieR, ESO, KOA and CADC archive services.
+helium-enhanced isochrones (Zenodo 13810675), and the VizieR, SDSS SkyServer, ESO, KOA and CADC archive
+services.
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia
 (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC).

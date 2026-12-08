@@ -1,0 +1,13 @@
+{
+ "n_valid": 49,
+ "n_clipped": 0,
+ "clipped": [],
+ "chi2": 79.51052134589061,
+ "dof": 48,
+ "p": 0.002853545943457445,
+ "median_rv": -13.783145,
+ "robust_sigma": 3.208963161600001,
+ "median_err": 2.552691,
+ "weighted_std": 4.421853240224677,
+ "detected": false
+}

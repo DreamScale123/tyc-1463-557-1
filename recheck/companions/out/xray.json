@@ -1,0 +1,147 @@
+{
+ "T": {
+  "l": 0.4211492401141254,
+  "b": 74.65872664964476,
+  "erosita_de_sky": false,
+  "J/A+A/588/A103/cat2rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/10A/1rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "J/A+A/682/A34/erass1-m": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/69/xmm4d13s": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/70/csc21mas": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/57/csc2master": {
+   "n": 0,
+   "rows": []
+  }
+ },
+ "S1": {
+  "l": 177.41772887351433,
+  "b": 44.43443961777795,
+  "erosita_de_sky": false,
+  "J/A+A/588/A103/cat2rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/10A/1rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "J/A+A/682/A34/erass1-m": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/69/xmm4d13s": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/70/csc21mas": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/57/csc2master": {
+   "n": 0,
+   "rows": []
+  }
+ },
+ "S2": {
+  "l": 128.00049080683812,
+  "b": -24.764995568961215,
+  "erosita_de_sky": false,
+  "J/A+A/588/A103/cat2rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/10A/1rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "J/A+A/682/A34/erass1-m": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/69/xmm4d13s": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/70/csc21mas": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/57/csc2master": {
+   "n": 0,
+   "rows": []
+  }
+ },
+ "S3": {
+  "l": 324.98244281371063,
+  "b": -70.74405142956073,
+  "erosita_de_sky": true,
+  "J/A+A/588/A103/cat2rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/10A/1rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "J/A+A/682/A34/erass1-m": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/69/xmm4d13s": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/70/csc21mas": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/57/csc2master": {
+   "n": 0,
+   "rows": []
+  }
+ },
+ "S4": {
+  "l": 194.259344795571,
+  "b": -81.31785108614605,
+  "erosita_de_sky": true,
+  "J/A+A/588/A103/cat2rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/10A/1rxs": {
+   "n": 0,
+   "rows": []
+  },
+  "J/A+A/682/A34/erass1-m": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/69/xmm4d13s": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/70/csc21mas": {
+   "n": 0,
+   "rows": []
+  },
+  "IX/57/csc2master": {
+   "n": 0,
+   "rows": []
+  }
+ }
+}

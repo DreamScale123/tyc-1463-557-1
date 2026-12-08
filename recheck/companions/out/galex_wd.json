@@ -1,0 +1,199 @@
+{
+ "empirical_fit": {
+  "nuv": [
+   -8.77428966764618,
+   48.204360997728
+  ],
+  "nuv_scatter": 0.20728824499338597,
+  "n_nuv": 47,
+  "fuv": [
+   -20.013905280859483,
+   95.45069092007998
+  ],
+  "fuv_scatter": 1.049261544557262,
+  "n_fuv": 48
+ },
+ "T": {
+  "n_ctrl": 83,
+  "ctrl_fit": [
+   8.018209082625543,
+   -1.456702496116334
+  ],
+  "ctrl_scatter": 0.34278332082172064,
+  "ebv": 0.02160535,
+  "measurements": [
+   [
+    "AIS",
+    15.78903,
+    0.0101708826,
+    -999,
+    -999,
+    276,
+    110,
+    0.3714186,
+    0
+   ]
+  ],
+  "adopted_nuv": 15.78903,
+  "adopted_err": 0.0101708826,
+  "adopted_survey": "AIS",
+  "predicted_nuv": 15.782490297950831,
+  "z_excess": -0.019069846135218223,
+  "F_obs_over_pred": 0.9939948154537978,
+  "nuv_tile_limit": 21.510307790891904,
+  "fuv": "not detected; tile 5-sigma limit 20.17 (exp 110 s, from 639 tile sources)",
+  "hottest_hidden_nuv": 18000.0,
+  "hottest_hidden_fuv": 10000.0,
+  "hottest_hidden_both": 10000.0,
+  "dist_pc": 98.9934653339504
+ },
+ "S1": {
+  "n_ctrl": 24,
+  "ctrl_fit": [
+   9.79084838456369,
+   -2.6984066622771503
+  ],
+  "ctrl_scatter": 0.2960422289243785,
+  "ebv": 0.0140162073,
+  "measurements": [
+   [
+    "AIS",
+    16.2242413,
+    0.0188772324,
+    -999,
+    -999,
+    125.05,
+    125.05,
+    0.362193316,
+    0
+   ],
+   [
+    "MIS",
+    16.1453285,
+    0.00364267151,
+    -999,
+    -999,
+    3035.05,
+    1399,
+    0.365704954,
+    256
+   ]
+  ],
+  "adopted_nuv": 16.1453285,
+  "adopted_err": 0.00364267151,
+  "adopted_survey": "MIS",
+  "predicted_nuv": 16.186035468739156,
+  "z_excess": 0.13749351797224824,
+  "F_obs_over_pred": 1.0382042144245915,
+  "nuv_tile_limit": 22.64399463904506,
+  "fuv": "not detected; tile 5-sigma limit 22.85 (exp 1399 s, from 1513 tile sources)",
+  "hottest_hidden_nuv": 19750.0,
+  "hottest_hidden_fuv": 8250.0,
+  "hottest_hidden_both": 8250.0,
+  "dist_pc": 147.34030178530176
+ },
+ "S3": {
+  "n_ctrl": 28,
+  "ctrl_fit": [
+   9.091270126901712,
+   -2.2031643896236894
+  ],
+  "ctrl_scatter": 0.32852270730636346,
+  "ebv": 0.00962002,
+  "measurements": [
+   [
+    "MIS",
+    17.9317036,
+    0.0110904751,
+    -999,
+    -999,
+    1909.25,
+    0,
+    0.5638087,
+    1
+   ],
+   [
+    "AIS",
+    17.906992,
+    0.024674736,
+    -999,
+    -999,
+    322,
+    322,
+    0.5606554,
+    1
+   ],
+   [
+    "AIS",
+    17.9325867,
+    0.0235593263,
+    -999,
+    -999,
+    321,
+    315,
+    0.441249728,
+    0
+   ]
+  ],
+  "adopted_nuv": 17.9317036,
+  "adopted_err": 0.0110904751,
+  "adopted_survey": "MIS",
+  "predicted_nuv": 17.492054343985604,
+  "z_excess": -1.3374994731650636,
+  "F_obs_over_pred": 0.6670222140369518,
+  "nuv_tile_limit": 22.473517319495826,
+  "fuv": "not detected; tile 5-sigma limit 21.12 (exp 322 s, from 479 tile sources)",
+  "hottest_hidden_nuv": 18500.0,
+  "hottest_hidden_fuv": 10750.0,
+  "hottest_hidden_both": 10750.0,
+  "dist_pc": 202.49609329706414
+ },
+ "S4": {
+  "n_ctrl": 69,
+  "ctrl_fit": [
+   8.243383366680868,
+   -1.4419111200379147
+  ],
+  "ctrl_scatter": 0.2574534664095096,
+  "ebv": 0.0111371158,
+  "measurements": [
+   [
+    "AIS",
+    17.9704113,
+    0.0336525552,
+    21.7753143,
+    0.300016046,
+    192,
+    192,
+    0.513985,
+    17
+   ],
+   [
+    "AIS",
+    17.9740372,
+    0.03585984,
+    21.54913,
+    0.4055786,
+    188,
+    188,
+    0.589991748,
+    1
+   ]
+  ],
+  "adopted_nuv": 17.9704113,
+  "adopted_err": 0.0336525552,
+  "adopted_survey": "AIS",
+  "predicted_nuv": 18.00125736666694,
+  "z_excess": 0.11880158262357998,
+  "F_obs_over_pred": 1.02881769840594,
+  "nuv_tile_limit": 21.135190947777204,
+  "fuv": "detected 21.78+-0.30 (AIS)",
+  "hottest_hidden_nuv": 17500.0,
+  "hottest_hidden_fuv": 12000.0,
+  "hottest_hidden_both": 12000.0,
+  "dist_pc": 298.19405746360155
+ },
+ "S2": {
+  "note": "no GALEX observation covers this position (MAST CAOM cone and GALEX catalogue cone both empty)"
+ }
+}

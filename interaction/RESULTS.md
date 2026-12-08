@@ -1,6 +1,16 @@
 # Are the five sub-luminous G dwarfs post-interaction stars?
 
-Run on 7 December 2026 by an AI agent working to written criteria. This report has had one pass only and has not been independently re-checked. Criteria were fixed before any new results: `CRITERIA.md`. They were not changed afterwards. Two quantities were added after the criteria (log g as a Part C quantity, and the infrared colour control); both are marked below.
+> **Re-checked on 8 December 2026.** Two blind re-derivations are in `recheck/companions/` and
+> `recheck/abundances/`. Most of this report reproduced. These parts did not and should not be quoted from here:
+> the upper period edges for T, S2 and S3 (306, 206 and 251 yr, not 443, 362 and 362); the 0.08 M☉ ranges
+> (gaps at 15–110 d); the NUV-only white-dwarf temperatures (the limit of about 12,000 K needs the FUV); "no
+> main-sequence companion above 0.35 M☉" (0.36–0.68 M☉ is what the colours exclude); S3's radial-velocity scatter;
+> "two independent survey spectra" for S1's carbon and nitrogen (two other pipelines read normal carbon in the
+> same data, one of them at log g 4.68); and helium "above any known population" (it overlaps ω Centauri).
+> Eccentric orbits, which this report did not model, are in `recheck/companions/RESULTS.md`. The README has the
+> corrected statements.
+
+Run on 7 December 2026 by an AI agent working to written criteria. This is the first pass. Criteria were fixed before any new results: `CRITERIA.md`. They were not changed afterwards. Two quantities were added after the criteria (log g as a Part C quantity, and the infrared colour control); both are marked below.
 
 Stars: T = TYC 1463-557-1 = Gaia DR3 1247688175582546688; S1 = 817780125554614912; S2 = 369906845803082880; S3 = 4991372058087030144; S4 = 5040370900425205760.
 
